@@ -14,7 +14,7 @@ No! The mod automatically fetches textures based off of what is equipped at the 
 Create an issue on the repo, and I will look at it as soon as I can, or alternatively contact me on discord **Archie the inventor#4744**
 
 ## Will other people see my loadout as well as me?
-Yes, all loadouts show for everyone on that server, as long as you didn't change your items after they started up their game
+Yes, all loadouts show for everyone on that server that also has the mod installed, as long as you didn't change your items after they started up their game
 
 ## Can I get any of these mods as individual setups?
 Currently the following are available as individual mods:
