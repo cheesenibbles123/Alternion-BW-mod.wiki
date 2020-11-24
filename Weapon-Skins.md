@@ -29,8 +29,19 @@ Category (Public/Restricted)
 
 
 - Annely Revolver
+
+![annely_royal_front](Images/WeaponSkins/annely_royal_front.png)
+![annely_royal_rear](Images/WeaponSkins/annely_royal_rear.png)
+
 - Duckfoot
+
+![annely_royal_front](Images/WeaponSkins/annely_royal_front.png)
+![annely_royal_rear](Images/WeaponSkins/annely_royal_rear.png)
+
 - Axe
+
+![axe_royal_front](Images/WeaponSkins/axe_royal_front.png)
+![axe_royal_rear](Images/WeaponSkins/axe_royal_rear.png)
 
 ## Diamond
 
