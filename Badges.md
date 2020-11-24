@@ -62,7 +62,31 @@ Given to the frog crew for being a meme
 ## Team Badges
 
 - `SE`
+
+Starting SE badge
+
+![SE](Images/SE.png)
+
 - `RMD`
+
+Starting RMD badge
+
+![RMD](Images/RMD.png)
+
 - `CC`
+
+Starting CC badge
+
+![CC](Images/CC.png)
+
 - `GT`
+
+Starting GT badge
+
+![GT](Images/GT.png)
+
 - `UC`
+
+Starting UC badge
+
+![UC](Images/UC.png)
