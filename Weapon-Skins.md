@@ -19,9 +19,15 @@ Category (Public/Restricted)
 
 - Musket
 
-![musket_royal_front](Images/WeaponSkins/musket_royal_front.png) ![musket_royal_rear](Images/WeaponSkins/musket_royal_rear.png)
+![musket_royal_front](Images/WeaponSkins/musket_royal_front.png)
+![musket_royal_rear](Images/WeaponSkins/musket_royal_rear.png)
 
 - Nockgun
+
+![nockgun_royal_front](Images/WeaponSkins/nockgun_royal_front.png)
+![nockgun_royal_rear](Images/WeaponSkins/nockgun_royal_rear.png)
+
+
 - Annely Revolver
 - Duckfoot
 - Axe
