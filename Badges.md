@@ -4,19 +4,12 @@
 
 # Restricted
 
-## Team Badges
-
-- `SE`
-- `RMD`
-- `CC`
-- `GT`
-- `UC`
-
 ## Unique
 
 These are only handed out for assisting in testing, or for special occasions as their respective descriptions will say.
 
 - `modder`
+![modder](/Images/modder.png)
 - `shark`
 - `rocket`
 - `axeaxeaxe`
@@ -24,3 +17,11 @@ These are only handed out for assisting in testing, or for special occasions as 
 - `halo`
 - `HM`
 - `swivel`
+
+## Team Badges
+
+- `SE`
+- `RMD`
+- `CC`
+- `GT`
+- `UC`
