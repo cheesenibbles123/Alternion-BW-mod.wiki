@@ -10,37 +10,37 @@ These are only handed out for assisting in testing as their respective descripti
 
 - `modder`
 
-![modder](Images/modder.png)
+![modder](Images/Badges/modder.png)
 
 Given to those who have made mods for the game
 
 - `shark`
 
-![shark](Images/shark.png)
+![shark](Images/Badges/shark.png)
 
 Given to Space Shark for assisting with testing
 
 - `rocket`
 
-![rocket](Images/rocket.png)
+![rocket](Images/Badges/rocket.png)
 
 Given to Westy for assisting with testing
 
 - `Halo`
 
-![halo](Images/Halo.png)
+![halo](Images/Badges/Halo.png)
 
 Given to Spartan for assisting with testing
 
 - `HM`
 
-![HM](Images/HM.png)
+![HM](Images/Badges/HM.png)
 
 Given to Infiningen for assisting with testing
 
 - `swivel`
 
-![swivel](Images/swivel.png)
+![swivel](Images/Badges/swivel.png)
 
 Given to Pernati for assisting with testing
 
@@ -49,13 +49,13 @@ These are only handed out for special occasions as their respective descriptions
 
 - `AxeBadge`
 
-![AxeBadge](Images/AxeBadge.png)
+![AxeBadge](Images/Badges/AxeBadge.png)
 
 Given to those who participated on the team who in **Balancewake 1** used an axe
 
 - `Frog`
 
-![Frog](Images/Frog.png)
+![Frog](Images/Badges/Frog.png)
 
 Given to the frog crew for being a meme
 
@@ -65,7 +65,7 @@ Given to the frog crew for being a meme
 
 Starting SE badge
 
-![SE](Images/SE.png)
+![SE](Images/Badges/SE.png)
 
 From event: Buccaneer Bay Brawl 2
 
@@ -73,7 +73,7 @@ From event: Buccaneer Bay Brawl 2
 
 Starting RMD badge
 
-![RMD](Images/RMD.png)
+![RMD](Images/Badges/RMD.png)
 
 From event: Buccaneer Bay Brawl 2
 
@@ -81,7 +81,7 @@ From event: Buccaneer Bay Brawl 2
 
 Starting CC badge
 
-![CC](Images/CC.png)
+![CC](Images/Badges/CC.png)
 
 From event: Buccaneer Bay Brawl 2
 
@@ -89,7 +89,7 @@ From event: Buccaneer Bay Brawl 2
 
 Starting GT badge
 
-![GT](Images/GT.png)
+![GT](Images/Badges/GT.png)
 
 From event: Buccaneer Bay Brawl 2
 
@@ -97,6 +97,6 @@ From event: Buccaneer Bay Brawl 2
 
 Starting UC badge
 
-![UC](Images/UC.png)
+![UC](Images/Badges/UC.png)
 
 From event: Buccaneer Bay Brawl 2
