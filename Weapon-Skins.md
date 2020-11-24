@@ -1,8 +1,26 @@
+# Formatting
+
+The layout of this page is as followed:
+
+```
+Category (Public/Restricted)
+| - Skin Set 1
+| | - Musket
+| | - Blunderbuss
+| \ - ...
+| - Skin Set 2
+| \ ...
+\ ...
+```
+
 # Public
 
 ## Royal
 
 - Musket
+
+![musket_royal_front](Images/WeaponSkins/musket_royal_front.png) ![musket_royal_rear](Images/WeaponSkins/musket_royal_rear.png)
+
 - Nockgun
 - Annely Revolver
 - Duckfoot
