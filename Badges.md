@@ -4,6 +4,10 @@
 
 ![Ice](Images/Badges/Ice.png)
 
+- `magma`
+
+![magma](Images/Badges/magma.png)
+
 # Restricted
 
 ## Unique
