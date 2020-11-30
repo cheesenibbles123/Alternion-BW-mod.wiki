@@ -1,3 +1,12 @@
+# Contents
+
+- <a href="Public">Public</a>
+- <a href="Restricted">Restriced</a>
+   - <a href="Unique">Unique Badges</a>
+   - <a href="Event">Event Badges</a>
+   - <a href="Team">Team Badges</a>
+
+<a id="Public"></a>
 # Public
 
 - `Ice`
@@ -8,9 +17,11 @@
 
 ![magma](Images/Badges/magma.png)
 
+<a id="Restricted"></a>
 # Restricted
 
-## Unique
+<a id="Unique"></a>
+## Unique Badges
 
 These are only handed out for assisting in testing as their respective descriptions will say.
 
@@ -50,7 +61,8 @@ Given to Infiningen for assisting with testing
 
 Given to Pernati for assisting with testing
 
-## Event
+<a id="Event"></a>
+## Event Badges
 These are only handed out for special occasions as their respective descriptions will say.
 
 - `AxeBadge`
@@ -65,6 +77,7 @@ Given to those who participated on the team who in **Balancewake 1** used an axe
 
 Given to the frog crew for being a meme
 
+<a id="Team"></a>
 ## Team Badges
 
 - `SE`
