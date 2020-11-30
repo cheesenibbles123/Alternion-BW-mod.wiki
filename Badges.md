@@ -1,6 +1,8 @@
 # Public
 
-- N/A
+- `Ice`
+
+![Ice](Images/Badges/Ice.png)
 
 # Restricted
 
