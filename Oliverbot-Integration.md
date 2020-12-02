@@ -58,6 +58,9 @@ Result(s):
 
 ![Oliverbot Overview](Images/OliverbotIntegration/overview.PNG)
 
+
+***Commands being used***
+
 ![Oliverbot Badge Assign](Images/OliverbotIntegration/assignice.PNG)
 ![Oliverbot Sail Assign](Images/OliverbotIntegration/assignice.PNG)
 ![Oliverbot Main Sail Assign](Images/OliverbotIntegration/assignmainsail.PNG)
