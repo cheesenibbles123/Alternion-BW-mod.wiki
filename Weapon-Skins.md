@@ -103,7 +103,7 @@ ID : `nockgun_inverted`
 
 - Axe
 
-ID : `axe_invert`
+ID : `axe_inverted`
 
 ![axe_invert_front](Images/WeaponSkins/axe_invert_front.png)
 ![axe_invert_rear](Images/WeaponSkins/axe_invert_rear.png)
