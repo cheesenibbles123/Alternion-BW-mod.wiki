@@ -1,10 +1,10 @@
 # Contents
 
-- [Public](#public)
-- [Restriced](#restricted)
-   - [Unique Badges](#unique-badges)
-   - [Event Badges](#event-badges)
-   - [Team Badges](#team-badges)
+[Public](#public)
+[Restriced](#restricted)
+- [Unique Badges](#unique-badges)
+- [Event Badges](#event-badges)
+- [Team Badges](#team-badges)
 
 # Public
 

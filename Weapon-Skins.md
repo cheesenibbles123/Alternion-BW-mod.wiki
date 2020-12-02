@@ -1,17 +1,13 @@
 # Formatting
 
-The layout of this page is as followed:
+## Contents
 
-```
-Category (Public/Restricted)
-| - Skin Set 1
-| | - Musket
-| | - Blunderbuss
-| \ - ...
-| - Skin Set 2
-| \ ...
-\ ...
-```
+[Public](#public)
+- [Royal](#royal)
+- [Diamond](#diamond)
+- [Mosaic](#mosaic)
+- [Inverted](#Inverted)
+[Restriced](#restricted)
 
 ### NOTE
 These are rendered images, and not real ingame ones, ingame things are generally reasonably darker
@@ -88,7 +84,7 @@ ID : `axe_mosaic`
 ![axe_mosaic_front](Images/WeaponSkins/axe_mosaic_front.png)
 ![axe_mosaic_rear](Images/WeaponSkins/axe_mosaic_rear.png)
 
-## Invert
+## Inverted
 
 - Musket
 
