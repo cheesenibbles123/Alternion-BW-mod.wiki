@@ -33,10 +33,10 @@ ID : `nockgun_royal`
 
 - Annely Revolver
 
-ID : `annely_royal`
+ID : `annelyRevolver_royal`
 
-![annely_royal_front](Images/WeaponSkins/annely_royal_front.png)
-![annely_royal_rear](Images/WeaponSkins/annely_royal_rear.png)
+![annelyRevolver_royal_front](Images/WeaponSkins/annely_royal_front.png)
+![annelyRevolver_royal_rear](Images/WeaponSkins/annely_royal_rear.png)
 
 - Duckfoot
 
