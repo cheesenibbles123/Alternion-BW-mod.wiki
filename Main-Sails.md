@@ -1,6 +1,7 @@
 ## Contents
 
 [Public](#public)
+
 [Restricted](#restricted)
 
 # Public

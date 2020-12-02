@@ -7,6 +7,7 @@
 - [Diamond](#diamond)
 - [Mosaic](#mosaic)
 - [Inverted](#Inverted)
+
 [Restriced](#restricted)
 
 ### NOTE
