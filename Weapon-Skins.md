@@ -89,14 +89,14 @@ ID : `axe_mosaic`
 
 - Musket
 
-ID : `musket_invert`
+ID : `musket_inverted`
 
 ![musket_invert_front](Images/WeaponSkins/musket_invert_front.png)
 ![musket_invert_rear](Images/WeaponSkins/musket_invert_rear.png)
 
 - Nockgun
 
-ID : `nockgun_invert`
+ID : `nockgun_inverted`
 
 ![nockgun_invert_front](Images/WeaponSkins/nockgun_invert_front.png)
 ![nockgun_invert_rear](Images/WeaponSkins/nockgun_invert_rear.png)
