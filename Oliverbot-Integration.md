@@ -5,13 +5,13 @@ Oliverbot has commands that let you update and view you current setup within the
 [Registration](#registration)
 
 [Commands](#commands)
-	- [Help](#help)
-	- [Overview](#overview)
-	- [Assign](#assign)
-	- [List](#list)
-		- [Badges](#listbadges)
-		- [Sails](#listsails)
-		- [Main Sails](#listmainsails)
+   - [Help](#help)
+   - [Overview](#overview)
+   - [Assign](#assign)
+   - [List](#list)
+      - [Badges](#listbadges)
+      - [Sails](#listsails)
+      - [Main Sails](#listmainsails)
 
 # Registration
 
@@ -57,7 +57,6 @@ Result(s):
 ***Original Overview for reference***
 
 ![Oliverbot Overview](Images/OliverbotIntegration/overview.PNG)
-
 
 ***Commands being used***
 
