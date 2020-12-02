@@ -12,6 +12,7 @@ Oliverbot has commands that let you update and view you current setup within the
       - [Badges](#listbadges)
       - [Sails](#listsails)
       - [Main Sails](#listmainsails)
+      - [Weapons](#listweapons)
 
 # Registration
 
