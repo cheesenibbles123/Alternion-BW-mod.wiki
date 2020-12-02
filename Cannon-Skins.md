@@ -11,8 +11,8 @@ Item ID: `gold_bracing`
 
 Item ID: `diamond_bracing`
 
-![Cannon Diamond Bracing](Images/Cannons/goldbracing_front.png)
-![Cannon Diamond Bracing](Images/Cannons/goldbracing_rear.png)
+![Cannon Diamond Bracing](Images/Cannons/diamondbracing_front.png)
+![Cannon Diamond Bracing](Images/Cannons/diamondbracing_rear.png)
 
 # Restricted
 
