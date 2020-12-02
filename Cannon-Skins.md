@@ -1,13 +1,13 @@
 # Public
 
-- `gold_bracing`
+### Gold Cannons
 
 Item ID: `gold_bracing`
 
 ![Cannon Gold Bracing](Images/Cannons/goldbracing_front.png)
 ![Cannon Gold Bracing](Images/Cannons/goldbracing_rear.png)
 
-- `diamond_bracing`
+### Diamond Cannons
 
 Item ID: `diamond_bracing`
 
