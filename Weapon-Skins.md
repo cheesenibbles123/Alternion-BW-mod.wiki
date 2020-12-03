@@ -90,6 +90,20 @@ ID : `axe_mosaic`
 ![axe_mosaic_front](Images/WeaponSkins/axe_mosaic_front.png)
 ![axe_mosaic_rear](Images/WeaponSkins/axe_mosaic_rear.png)
 
+- Blunderbuss
+
+ID : `blunderbuss_mosaic`
+
+![blunderbuss_mosaic_front](Images/WeaponSkins/blunderbuss_mosaic_front.png)
+![blunderbuss_mosaic_rear](Images/WeaponSkins/blunderbuss_mosaic_rear.png)
+
+- HandMortar
+
+ID : `handmortar_mosaic`
+
+![handmortar_mosaic_front](Images/WeaponSkins/hm_mosaic_front.png)
+![handmortar_mosaic_rear](Images/WeaponSkins/hm_mosaic_rear.png)
+
 ## Inverted
 
 - Axe
