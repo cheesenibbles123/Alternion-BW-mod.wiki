@@ -16,6 +16,27 @@ These are rendered images, and not real ingame ones, ingame things are generally
 
 ## Royal
 
+- Annely Revolver
+
+ID : `annelyRevolver_royal`
+
+![annelyRevolver_royal_front](Images/WeaponSkins/annely_royal_front.png)
+![annelyRevolver_royal_rear](Images/WeaponSkins/annely_royal_rear.png)
+
+- Axe
+
+ID : `axe_royal`
+
+![axe_royal_front](Images/WeaponSkins/axe_royal_front.png)
+![axe_royal_rear](Images/WeaponSkins/axe_royal_rear.png)
+
+- Duckfoot
+
+ID : `duckfoot_royal`
+
+![duckfoot_royal_front](Images/WeaponSkins/duckfoot_royal_front.png)
+![duckfoot_royal_rear](Images/WeaponSkins/duckfoot_royal_rear.png)
+
 - Musket
 
 ID : `musket_royal`
@@ -30,29 +51,21 @@ ID : `nockgun_royal`
 ![nockgun_royal_front](Images/WeaponSkins/nockgun_royal_front.png)
 ![nockgun_royal_rear](Images/WeaponSkins/nockgun_royal_rear.png)
 
+- Pike
 
-- Annely Revolver
+ID : `pike_royal`
 
-ID : `annelyRevolver_royal`
+![pike_royal_front](Images/WeaponSkins/pike_royal_front.png)
+![pike_royal_rear](Images/WeaponSkins/pike_royal_rear.png)
 
-![annelyRevolver_royal_front](Images/WeaponSkins/annely_royal_front.png)
-![annelyRevolver_royal_rear](Images/WeaponSkins/annely_royal_rear.png)
+## Diamond
 
 - Duckfoot
 
-ID : `duckfoot_royal`
+ID : `duckfoot_diamond`
 
-![duckfoot_royal_front](Images/WeaponSkins/duckfoot_royal_front.png)
-![duckfoot_royal_rear](Images/WeaponSkins/duckfoot_royal_rear.png)
-
-- Axe
-
-ID : `axe_royal`
-
-![axe_royal_front](Images/WeaponSkins/axe_royal_front.png)
-![axe_royal_rear](Images/WeaponSkins/axe_royal_rear.png)
-
-## Diamond
+![duckfoot_diamond_front](Images/WeaponSkins/duckfoot_diamond_front.png)
+![duckfoot_diamond_rear](Images/WeaponSkins/duckfoot_diamond_rear.png)
 
 - Musket
 
@@ -68,14 +81,6 @@ ID : `nockgun_diamond`
 ![nockgun_diamond_front](Images/WeaponSkins/nockgun_diamond_front.png)
 ![nockgun_diamond_rear](Images/WeaponSkins/nockgun_diamond_rear.png)
 
-
-- Duckfoot
-
-ID : `duckfoot_diamond`
-
-![duckfoot_diamond_front](Images/WeaponSkins/duckfoot_diamond_front.png)
-![duckfoot_diamond_rear](Images/WeaponSkins/duckfoot_diamond_rear.png)
-
 ## Mosaic
 
 - Axe
@@ -86,6 +91,20 @@ ID : `axe_mosaic`
 ![axe_mosaic_rear](Images/WeaponSkins/axe_mosaic_rear.png)
 
 ## Inverted
+
+- Axe
+
+ID : `axe_inverted`
+
+![axe_invert_front](Images/WeaponSkins/axe_invert_front.png)
+![axe_invert_rear](Images/WeaponSkins/axe_invert_rear.png)
+
+- Blunderbuss
+
+ID : `blunderbuss_inverted`
+
+![blunderbuss_invert_front](Images/WeaponSkins/blunderbuss_inverted_front.png)
+![blunderbuss_invert_rear](Images/WeaponSkins/blunderbuss_inverted_rear.png)
 
 - Musket
 
@@ -100,13 +119,6 @@ ID : `nockgun_inverted`
 
 ![nockgun_invert_front](Images/WeaponSkins/nockgun_invert_front.png)
 ![nockgun_invert_rear](Images/WeaponSkins/nockgun_invert_rear.png)
-
-- Axe
-
-ID : `axe_inverted`
-
-![axe_invert_front](Images/WeaponSkins/axe_invert_front.png)
-![axe_invert_rear](Images/WeaponSkins/axe_invert_rear.png)
 
 # Restricted
 
