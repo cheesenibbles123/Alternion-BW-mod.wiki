@@ -6,6 +6,13 @@
 - [Unique Badges](#unique-badges)
 - [Event Badges](#event-badges)
 - [Team Badges](#team-badges)
+   - [AF](#af)
+   - [Candelight Cove](#candelight-cove)
+   - [Great Tortuga](#great-tortuga)
+   - [Rub My Duckies](#rub-my-duckies)
+   - [SE](#se)
+   - [Swabby Oasis](#swabby-oasis)
+   - [UC](#uc)
 
 # Public
 
@@ -23,24 +30,6 @@
 
 These are only handed out for assisting in testing as their respective descriptions will say.
 
-- `modder`
-
-![modder](Images/Badges/modder.png)
-
-Given to those who have made mods for the game
-
-- `shark`
-
-![shark](Images/Badges/shark.png)
-
-Given to Space Shark for assisting with testing
-
-- `rocket`
-
-![rocket](Images/Badges/rocket.png)
-
-Given to Westy for assisting with testing
-
 - `Halo`
 
 ![halo](Images/Badges/Halo.png)
@@ -52,6 +41,24 @@ Given to Spartan for assisting with testing
 ![HM](Images/Badges/HM.png)
 
 Given to Infiningen for assisting with testing
+
+- `modder`
+
+![modder](Images/Badges/modder.png)
+
+Given to those who have made mods for the game
+
+- `rocket`
+
+![rocket](Images/Badges/rocket.png)
+
+Given to Westy for assisting with testing
+
+- `shark`
+
+![shark](Images/Badges/shark.png)
+
+Given to Space Shark for assisting with testing
 
 - `swivel`
 
@@ -76,42 +83,80 @@ Given to the frog crew for being a meme
 
 ## Team Badges
 
-- `SE`
+### AF
 
-Starting SE badge
+   - `AF`
 
-![SE](Images/Badges/SE.png)
+      Starting AF badge
 
-From event: Buccaneer Bay Brawl 2
+      ![AF](Images/Badges/AF.png)
 
-- `RMD`
+      From event: Balancewake 3
 
-Starting RMD badge
+### Candelight Cove
 
-![RMD](Images/Badges/RMD.png)
+   - `CC`
 
-From event: Buccaneer Bay Brawl 2
+      Starting CC badge
 
-- `CC`
+      ![CC](Images/Badges/CC.png)
 
-Starting CC badge
+      From event: Buccaneer Bay Brawl 2
 
-![CC](Images/Badges/CC.png)
+### Great Tortuga
 
-From event: Buccaneer Bay Brawl 2
+   - `GT`
 
-- `GT`
+      Starting GT badge
 
-Starting GT badge
+      ![GT](Images/Badges/GT.png)
 
-![GT](Images/Badges/GT.png)
+      From event: Buccaneer Bay Brawl 2
 
-From event: Buccaneer Bay Brawl 2
+### Rub My Duckies
 
-- `UC`
+   - `RMD`
 
-Starting UC badge
+      Starting RMD badge
 
-![UC](Images/Badges/UC.png)
+      ![RMD](Images/Badges/RMD.png)
 
-From event: Buccaneer Bay Brawl 2
+      From event: Buccaneer Bay Brawl 2
+
+### SE
+
+   - `SE`
+ 
+      Starting SE badge
+
+      ![SE](Images/Badges/SE.png)
+
+      From event: Buccaneer Bay Brawl 2
+
+   - `SE2`
+ 
+      Second iteration of the SE badge
+
+      ![SE2](Images/Badges/SE2.png)
+
+      From event: Balancewake 3
+
+### Swabby Oasis
+   
+   - `SO`
+
+      Starting Swabby Oasis Badge
+
+      ![SO](Images/Badges/SO.png)
+
+      From event: Balancewake 3
+
+### UC
+
+   - `UC`
+
+      Starting UC badge
+
+      ![UC](Images/Badges/UC.png)
+
+      From event: Buccaneer Bay Brawl 2

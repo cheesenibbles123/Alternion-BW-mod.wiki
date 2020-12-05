@@ -3,12 +3,16 @@
 [Public](#public)
 
 [Restricted](#restricted)
+- [Independants](#independants)
+- [Teams](#teams)
 
 # Public
 
 - N/A
 
 # Restricted
+
+## Independants
 
 - `csharpSkin`
 
@@ -18,6 +22,18 @@
 
 ![spaceSkin](Images/NormalSails/spaceSkin.png)
 
-- `PirateFrogSkin`
+## Teams
 
-![PirateFrogSkin](Images/NormalSails/PirateFrogSkin.png)
+- UC
+   - `PirateFrogSkin`
+
+   BBB2 Sail
+
+   ![PirateFrogSkin](Images/NormalSails/PirateFrogSkin.png)
+
+- SE
+   - `SESec`
+   
+   BW3 sail
+
+   ![SESec](Images/NormalSails/SESec.png)
