@@ -5,6 +5,9 @@
 [Restricted](#restricted)
 - [Independants](#independants)
 - [Team Sails](#team-sails)
+   - [SE](#se)
+   - [Swabby Oasis](#swabby-oasis)
+   - [UC](#uc)
 
 # Public
 
@@ -22,9 +25,13 @@
 
 ![spaceMainSkin](Images/MainSails/spaceMainSkin.png)
 
+- `spartanSails`
+
+![spartanSails](Images/MainSails/spartanSails.png)
+
 ## Team Sails
 
-- SE
+### SE
 
    - `SEMainSkin`
 
@@ -38,7 +45,7 @@
 
       ![SEMain](Images/MainSails/SEMain.png)
 
-- Swabby Oasis
+### Swabby Oasis
 
    - `SOMainSail`
 
@@ -46,10 +53,10 @@
 
       ![SOMainSail](Images/MainSails/SOMainSail.png)
 
-- UC
+### UC
 
    - `PirateFrogMainSkin`
-   
+
       BBB2 MainSail
 
       ![PirateFrogMainSkin](Images/MainSails/PirateFrogMainSkin.png)
