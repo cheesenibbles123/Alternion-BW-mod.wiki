@@ -26,7 +26,7 @@ ID : `annelyRevolver_blue`
 ![annelyRevolver_blue_front](Images/WeaponSkins/annelyRevolver_blue_front.png)
 ![annelyRevolver_blue_rear](Images/WeaponSkins/annelyRevolver_blue_rear.png)
 
-- Axe
+- Axe + Rapier
 
 ID : `axe_blue`
 
@@ -39,6 +39,20 @@ ID : `duckfoot_blue`
 
 ![duckfoot_blue_front](Images/WeaponSkins/duckfoot_blue_front.png)
 ![duckfoot_blue_rear](Images/WeaponSkins/duckfoot_blue_rear.png)
+
+- Hammer
+
+ID : `hammer_blue`
+
+![hammer_blue_front](Images/WeaponSkins/hammer_blue_front.png)
+![hammer_blue_rear](Images/WeaponSkins/hammer_blue_rear.png)
+
+- HandMortar
+
+ID : `handmortar_blue`
+
+![handmortar_blue_front](Images/WeaponSkins/hm_blue_front.png)
+![handmortar_blue_rear](Images/WeaponSkins/hm_blue_rear.png)
 
 - Matchlock
 
@@ -68,6 +82,13 @@ ID : `pike_blue`
 ![pike_blue_front](Images/WeaponSkins/pike_blue_front.png)
 ![pike_blue_rear](Images/WeaponSkins/pike_blue_rear.png)
 
+- Tomohawk
+
+ID : `tomohawk_blue`
+
+![tomohawk_blue_front](Images/WeaponSkins/tomohawk_blue_front.png)
+![tomohawk_blue_rear](Images/WeaponSkins/tomohawk_blue_rear.png)
+
 ## Red
 
 ## Royal
@@ -92,13 +113,6 @@ ID : `duckfoot_royal`
 
 ![duckfoot_royal_front](Images/WeaponSkins/duckfoot_royal_front.png)
 ![duckfoot_royal_rear](Images/WeaponSkins/duckfoot_royal_rear.png)
-
-- HandMortar
-
-ID : `handmortar_blue`
-
-![handmortar_blue_front](Images/WeaponSkins/hm_blue_front.png)
-![handmortar_blue_rear](Images/WeaponSkins/hm_blue_rear.png)
 
 - Musket
 
