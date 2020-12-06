@@ -3,6 +3,8 @@
 ## Contents
 
 [Public](#public)
+- [Red](#red)
+- [Blue](#blue)
 - [Royal](#royal)
 - [Diamond](#diamond)
 - [Mosaic](#mosaic)
@@ -12,7 +14,54 @@
 
 ### NOTE
 These are rendered images, and not real ingame ones, ingame things are generally reasonably darker
+
 # Public
+
+## Blue
+
+- Annely Revolver
+
+ID : `annelyRevolver_blue`
+
+![annelyRevolver_blue_front](Images/WeaponSkins/annelyRevolver_blue_front.png)
+![annelyRevolver_blue_rear](Images/WeaponSkins/annelyRevolver_blue_rear.png)
+
+- Axe
+
+ID : `axe_blue`
+
+![axe_blue_front](Images/WeaponSkins/axe_blue_front.png)
+![axe_blue_rear](Images/WeaponSkins/axe_blue_rear.png)
+
+- Duckfoot
+
+ID : `duckfoot_blue`
+
+![duckfoot_blue_front](Images/WeaponSkins/duckfoot_blue_front.png)
+![duckfoot_blue_rear](Images/WeaponSkins/duckfoot_blue_rear.png)
+
+- Musket
+
+ID : `musket_blue`
+
+![musket_blue_front](Images/WeaponSkins/musket_blue_front.png)
+![musket_blue_rear](Images/WeaponSkins/musket_blue_rear.png)
+
+- Nockgun
+
+ID : `nockgun_blue`
+
+![nockgun_blue_front](Images/WeaponSkins/nockgun_blue_front.png)
+![nockgun_blue_rear](Images/WeaponSkins/nockgun_blue_rear.png)
+
+- Pike
+
+ID : `pike_blue`
+
+![pike_blue_front](Images/WeaponSkins/pike_blue_front.png)
+![pike_blue_rear](Images/WeaponSkins/pike_blue_rear.png)
+
+## Red
 
 ## Royal
 
@@ -36,6 +85,20 @@ ID : `duckfoot_royal`
 
 ![duckfoot_royal_front](Images/WeaponSkins/duckfoot_royal_front.png)
 ![duckfoot_royal_rear](Images/WeaponSkins/duckfoot_royal_rear.png)
+
+- HandMortar
+
+ID : `handmortar_blue`
+
+![handmortar_blue_front](Images/WeaponSkins/hm_blue_front.png)
+![handmortar_blue_rear](Images/WeaponSkins/hm_blue_rear.png)
+
+- Matchlock
+
+ID : `matchlock_blue`
+
+![matchlock_blue_front](Images/WeaponSkins/matchlock_blue_front.png)
+![matchlock_blue_rear](Images/WeaponSkins/matchlock_blue_rear.png)
 
 - Musket
 
