@@ -3,12 +3,12 @@
 ## Contents
 
 [Public](#public)
-- [Red](#red)
 - [Blue](#blue)
-- [Royal](#royal)
 - [Diamond](#diamond)
-- [Mosaic](#mosaic)
 - [Inverted](#Inverted)
+- [Mosaic](#mosaic)
+- [Red](#red)
+- [Royal](#royal)
 
 [Restriced](#restricted)
 
@@ -89,6 +89,82 @@ ID : `tomohawk_blue`
 ![tomohawk_blue_front](Images/WeaponSkins/tomohawk_blue_front.png)
 ![tomohawk_blue_rear](Images/WeaponSkins/tomohawk_blue_rear.png)
 
+## Diamond
+
+- Duckfoot
+
+ID : `duckfoot_diamond`
+
+![duckfoot_diamond_front](Images/WeaponSkins/duckfoot_diamond_front.png)
+![duckfoot_diamond_rear](Images/WeaponSkins/duckfoot_diamond_rear.png)
+
+- Musket
+
+ID : `musket_diamond`
+
+![musket_diamond_front](Images/WeaponSkins/musket_diamond_front.png)
+![musket_diamond_rear](Images/WeaponSkins/musket_diamond_rear.png)
+
+- Nockgun
+
+ID : `nockgun_diamond`
+
+![nockgun_diamond_front](Images/WeaponSkins/nockgun_diamond_front.png)
+![nockgun_diamond_rear](Images/WeaponSkins/nockgun_diamond_rear.png)
+
+## Inverted
+
+- Axe
+
+ID : `axe_inverted`
+
+![axe_invert_front](Images/WeaponSkins/axe_invert_front.png)
+![axe_invert_rear](Images/WeaponSkins/axe_invert_rear.png)
+
+- Blunderbuss
+
+ID : `blunderbuss_inverted`
+
+![blunderbuss_invert_front](Images/WeaponSkins/blunderbuss_inverted_front.png)
+![blunderbuss_invert_rear](Images/WeaponSkins/blunderbuss_inverted_rear.png)
+
+- Musket
+
+ID : `musket_inverted`
+
+![musket_invert_front](Images/WeaponSkins/musket_invert_front.png)
+![musket_invert_rear](Images/WeaponSkins/musket_invert_rear.png)
+
+- Nockgun
+
+ID : `nockgun_inverted`
+
+![nockgun_invert_front](Images/WeaponSkins/nockgun_invert_front.png)
+![nockgun_invert_rear](Images/WeaponSkins/nockgun_invert_rear.png)
+
+## Mosaic
+
+- Axe
+
+ID : `axe_mosaic`
+
+![axe_mosaic_front](Images/WeaponSkins/axe_mosaic_front.png)
+![axe_mosaic_rear](Images/WeaponSkins/axe_mosaic_rear.png)
+
+- Blunderbuss
+
+ID : `blunderbuss_mosaic`
+
+![blunderbuss_mosaic_front](Images/WeaponSkins/blunderbuss_mosaic_front.png)
+![blunderbuss_mosaic_rear](Images/WeaponSkins/blunderbuss_mosaic_rear.png)
+
+- HandMortar
+
+ID : `handmortar_mosaic`
+
+![handmortar_mosaic_front](Images/WeaponSkins/hm_mosaic_front.png)
+![handmortar_mosaic_rear](Images/WeaponSkins/hm_mosaic_rear.png)
+
 ## Red
 
 ## Royal
@@ -134,82 +210,6 @@ ID : `pike_royal`
 
 ![pike_royal_front](Images/WeaponSkins/pike_royal_front.png)
 ![pike_royal_rear](Images/WeaponSkins/pike_royal_rear.png)
-
-## Diamond
-
-- Duckfoot
-
-ID : `duckfoot_diamond`
-
-![duckfoot_diamond_front](Images/WeaponSkins/duckfoot_diamond_front.png)
-![duckfoot_diamond_rear](Images/WeaponSkins/duckfoot_diamond_rear.png)
-
-- Musket
-
-ID : `musket_diamond`
-
-![musket_diamond_front](Images/WeaponSkins/musket_diamond_front.png)
-![musket_diamond_rear](Images/WeaponSkins/musket_diamond_rear.png)
-
-- Nockgun
-
-ID : `nockgun_diamond`
-
-![nockgun_diamond_front](Images/WeaponSkins/nockgun_diamond_front.png)
-![nockgun_diamond_rear](Images/WeaponSkins/nockgun_diamond_rear.png)
-
-## Mosaic
-
-- Axe
-
-ID : `axe_mosaic`
-
-![axe_mosaic_front](Images/WeaponSkins/axe_mosaic_front.png)
-![axe_mosaic_rear](Images/WeaponSkins/axe_mosaic_rear.png)
-
-- Blunderbuss
-
-ID : `blunderbuss_mosaic`
-
-![blunderbuss_mosaic_front](Images/WeaponSkins/blunderbuss_mosaic_front.png)
-![blunderbuss_mosaic_rear](Images/WeaponSkins/blunderbuss_mosaic_rear.png)
-
-- HandMortar
-
-ID : `handmortar_mosaic`
-
-![handmortar_mosaic_front](Images/WeaponSkins/hm_mosaic_front.png)
-![handmortar_mosaic_rear](Images/WeaponSkins/hm_mosaic_rear.png)
-
-## Inverted
-
-- Axe
-
-ID : `axe_inverted`
-
-![axe_invert_front](Images/WeaponSkins/axe_invert_front.png)
-![axe_invert_rear](Images/WeaponSkins/axe_invert_rear.png)
-
-- Blunderbuss
-
-ID : `blunderbuss_inverted`
-
-![blunderbuss_invert_front](Images/WeaponSkins/blunderbuss_inverted_front.png)
-![blunderbuss_invert_rear](Images/WeaponSkins/blunderbuss_inverted_rear.png)
-
-- Musket
-
-ID : `musket_inverted`
-
-![musket_invert_front](Images/WeaponSkins/musket_invert_front.png)
-![musket_invert_rear](Images/WeaponSkins/musket_invert_rear.png)
-
-- Nockgun
-
-ID : `nockgun_inverted`
-
-![nockgun_invert_front](Images/WeaponSkins/nockgun_invert_front.png)
-![nockgun_invert_rear](Images/WeaponSkins/nockgun_invert_rear.png)
 
 # Restricted
 
