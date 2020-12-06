@@ -40,6 +40,13 @@ ID : `duckfoot_blue`
 ![duckfoot_blue_front](Images/WeaponSkins/duckfoot_blue_front.png)
 ![duckfoot_blue_rear](Images/WeaponSkins/duckfoot_blue_rear.png)
 
+- Matchlock
+
+ID : `matchlock_blue`
+
+![matchlock_blue_front](Images/WeaponSkins/matchlock_blue_front.png)
+![matchlock_blue_rear](Images/WeaponSkins/matchlock_blue_rear.png)
+
 - Musket
 
 ID : `musket_blue`
@@ -92,13 +99,6 @@ ID : `handmortar_blue`
 
 ![handmortar_blue_front](Images/WeaponSkins/hm_blue_front.png)
 ![handmortar_blue_rear](Images/WeaponSkins/hm_blue_rear.png)
-
-- Matchlock
-
-ID : `matchlock_blue`
-
-![matchlock_blue_front](Images/WeaponSkins/matchlock_blue_front.png)
-![matchlock_blue_rear](Images/WeaponSkins/matchlock_blue_rear.png)
 
 - Musket
 
