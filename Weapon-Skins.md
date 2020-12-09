@@ -92,6 +92,10 @@ ID : `tomohawk_blue`
 
 ## Christmas
 
+- Annely
+
+ID : `annelyRevolver_christmas`
+
 - Axe
 
 ID : `axe_christmas`
@@ -99,6 +103,10 @@ ID : `axe_christmas`
 - Blunderbuss
 
 ID : `blunderbuss_christmas`
+
+- Cutlass
+
+ID: `cutlass_christmas`
 
 - Dagger
 
@@ -108,6 +116,14 @@ ID : `dagger_christmas`
 
 ID : `duckfoot_christmas`
 
+- Grenade
+
+ID : `grenade_christmas`
+
+- Handmortar
+
+ID : `handmortar_christmas`
+
 - Musket
 
 ID : `musket_christmas`
@@ -116,9 +132,17 @@ ID : `musket_christmas`
 
 ID : `nockgun_christmas`
 
+- Pike
+
+ID : `pike_christmas`
+
 - Rapier
 
 ID : `rapier_christmas`
+
+- Short Pistol
+
+ID : `shortPistol_christmas`
 
 ## Diamond
 
