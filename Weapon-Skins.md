@@ -4,6 +4,7 @@
 
 [Public](#public)
 - [Blue](#blue)
+- [Christmas](#christmas)
 - [Diamond](#diamond)
 - [Inverted](#Inverted)
 - [Mosaic](#mosaic)
@@ -89,6 +90,36 @@ ID : `tomohawk_blue`
 ![tomohawk_blue_front](Images/WeaponSkins/tomohawk_blue_front.png)
 ![tomohawk_blue_rear](Images/WeaponSkins/tomohawk_blue_rear.png)
 
+## Christmas
+
+- Axe
+
+ID : `axe_christmas`
+
+- Blunderbuss
+
+ID : `blunderbuss_christmas`
+
+- Dagger
+
+ID : `dagger_christmas`
+
+- Duckfoot
+
+ID : `duckfoot_christmas`
+
+- Musket
+
+ID : `musket_christmas`
+
+- Nockgun
+
+ID : `nockgun_christmas`
+
+- Rapier
+
+ID : `rapier_christmas`
+
 ## Diamond
 
 - Duckfoot
@@ -166,6 +197,13 @@ ID : `handmortar_mosaic`
 ![handmortar_mosaic_rear](Images/WeaponSkins/hm_mosaic_rear.png)
 
 ## Red
+
+- Musket
+
+ID : `musket_red`
+
+![musket_red_front](Images/WeaponSkins/musket_red_front.png)
+![musket_red_rear](Images/WeaponSkins/musket_red_rear.png)
 
 ## Royal
 
