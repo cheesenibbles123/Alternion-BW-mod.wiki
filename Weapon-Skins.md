@@ -130,6 +130,8 @@ ID : `handmortar_christmas`
 
 ID : `musket_christmas`
 
+![musket_christmas](Images/WeaponSkins/musket_christmas.png)
+
 - Nockgun
 
 ID : `nockgun_christmas`
