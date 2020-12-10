@@ -209,6 +209,10 @@ ID : `teaCup_inverted`
 
 ![teaCup_inverted](Images/WeaponSkins/teacup_inverted.png)
 
+- Spyglass
+
+ID : `spyglass_inverted`
+
 ## Mosaic
 
 - Axe
