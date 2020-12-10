@@ -116,6 +116,8 @@ ID : `dagger_christmas`
 
 ID : `duckfoot_christmas`
 
+![duckfoot_christmas](Images/WeaponSkins/duckfoot_christmas.png)
+
 - Grenade
 
 ID : `grenade_christmas`
@@ -131,6 +133,8 @@ ID : `musket_christmas`
 - Nockgun
 
 ID : `nockgun_christmas`
+
+![nockgun_christmas](Images/WeaponSkins/nockgun_christmas.png)
 
 - Pike
 
@@ -197,6 +201,12 @@ ID : `nockgun_inverted`
 ![nockgun_invert_front](Images/WeaponSkins/nockgun_invert_front.png)
 ![nockgun_invert_rear](Images/WeaponSkins/nockgun_invert_rear.png)
 
+- Tea
+
+ID : `teaCup_inverted`
+
+![teaCup_inverted](Images/WeaponSkins/teacup_inverted.png)
+
 ## Mosaic
 
 - Axe
@@ -245,12 +255,20 @@ ID : `axe_royal`
 ![axe_royal_front](Images/WeaponSkins/axe_royal_front.png)
 ![axe_royal_rear](Images/WeaponSkins/axe_royal_rear.png)
 
+- Dagger
+
+ID : `dagger_royal`
+
 - Duckfoot
 
 ID : `duckfoot_royal`
 
 ![duckfoot_royal_front](Images/WeaponSkins/duckfoot_royal_front.png)
 ![duckfoot_royal_rear](Images/WeaponSkins/duckfoot_royal_rear.png)
+
+- Grenade
+
+ID : `grenade_royal`
 
 - Musket
 
@@ -272,6 +290,10 @@ ID : `pike_royal`
 
 ![pike_royal_front](Images/WeaponSkins/pike_royal_front.png)
 ![pike_royal_rear](Images/WeaponSkins/pike_royal_rear.png)
+
+- Rapier
+
+ID : `rapier_royal`
 
 # Restricted
 
