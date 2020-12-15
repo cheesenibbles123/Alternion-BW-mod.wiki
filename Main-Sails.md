@@ -1,13 +1,3 @@
-## Contents
-
-Restricted
-
-- [Independants](#independants)
-- [Team Sails](#team-sails)
-   - [SE](#se)
-   - [Swabby Oasis](#swabby-oasis)
-   - [UC](#uc)
-
 <details>
    <summary>🔓 Public</summary>
 
