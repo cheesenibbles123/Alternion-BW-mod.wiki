@@ -34,9 +34,9 @@ Restricted
    <details>
       <summary>Independants</summary> 
 
-   - `csharpSkin`
+   - `csharpMainSkin`
 
-   <img src="Images/MainSails/csharpSkin.png" style="width:1024px;height:1024px;">
+   ![csharpMainSkin]("Images/MainSails/csharpSkin.png")
 
    - `spaceMainSkin`
 
@@ -51,14 +51,14 @@ Restricted
    <details> 
       <summary>Team Sails</summary>
 
-      <details>
-         <summary>SE</summary>
+   <details>
+        <summary>SE</summary>
 
       - `SEMainSkin`
 
-         BBB2 MainSail
+      BBB2 MainSail
 
-         ![SEMainSkin](Images/MainSails/SEMainSkin.png)
+      ![SEMainSkin](Images/MainSails/SEMainSkin.png)
 
       - `SEMain`
 
@@ -66,10 +66,10 @@ Restricted
 
          ![SEMain](Images/MainSails/SEMain.png)
 
-      </details>
+   </details>
 
-      <details>
-         <summary>Swabby Oasis</summary>
+   <details>
+      <summary>Swabby Oasis</summary>
 
       - `SOMainSail`
 
@@ -77,10 +77,10 @@ Restricted
 
          ![SOMainSail](Images/MainSails/SOMainSail.png)
 
-      </details>
+   </details>
 
-      <details>
-         <summary>UC</summary>
+   <details>
+      <summary>UC</summary>
 
       - `PirateFrogMainSkin`
 
@@ -88,8 +88,8 @@ Restricted
 
          ![PirateFrogMainSkin](Images/MainSails/PirateFrogMainSkin.png)
 
-      </details>
-      <!-- Team Sails -->
+   </details>
+   <!-- Team Sails -->
 
    </details>
    <!-- Restricted -->
