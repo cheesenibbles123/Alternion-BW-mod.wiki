@@ -14,7 +14,7 @@
 <details>
    <summary>🔒 Restricted</summary> 
 
-   <details>
+   <details style="margin-left: 5px;">
       <summary>🎖️ Independants</summary> 
 
    - `csharpMainSkin`
