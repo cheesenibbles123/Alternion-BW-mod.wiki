@@ -1,19 +1,26 @@
 ## Contents
 
-[Public](#public)
+Restricted
 
-[Restricted](#restricted)
 - [Independants](#independants)
 - [Team Sails](#team-sails)
    - [SE](#se)
    - [Swabby Oasis](#swabby-oasis)
    - [UC](#uc)
 
-# Public
+<details>
+   <summary>Public</summary>
 
-- N/A
+   - `green`
 
-# Restricted
+   - `red`
+
+   - `blue`
+
+</details>
+
+<details>
+   <summary>Restricted</summary>
 
 ## Independants
 
@@ -60,3 +67,5 @@
       BBB2 MainSail
 
       ![PirateFrogMainSkin](Images/MainSails/PirateFrogMainSkin.png)
+
+</details>
