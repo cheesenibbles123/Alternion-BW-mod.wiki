@@ -15,57 +15,72 @@ Restricted
 
    - `red`
 
-   - `blue`
+   - `blue`  <!-- Public -->
 
 </details>
 
 <details>
-   <summary>Restricted</summary>
+   <summary>Restricted</summary> 
 
-## Independants
+   <details>
+      <summary>Independants</summary> 
 
-- `csharpSkin`
+   - `csharpSkin`
 
-![csharpSkin](Images/MainSails/csharpSkin.png)
+   ![csharpSkin](Images/MainSails/csharpSkin.png)
 
-- `spaceMainSkin`
+   - `spaceMainSkin`
 
-![spaceMainSkin](Images/MainSails/spaceMainSkin.png)
+   ![spaceMainSkin](Images/MainSails/spaceMainSkin.png)
 
-- `spartanSails`
+   - `spartanSails`
 
-![spartanSails](Images/MainSails/spartanSails.png)
+   ![spartanSails](Images/MainSails/spartanSails.png)
 
-## Team Sails
+   </details>
 
-### SE
+   <details> 
+      <summary>Team Sails</summary>
 
-   - `SEMainSkin`
+      <details>
+         <summary>SE</summary>
 
-      BBB2 MainSail
+      - `SEMainSkin`
 
-      ![SEMainSkin](Images/MainSails/SEMainSkin.png)
+         BBB2 MainSail
 
-   - `SEMain`
+         ![SEMainSkin](Images/MainSails/SEMainSkin.png)
 
-      BW3 MainSail
+      - `SEMain`
 
-      ![SEMain](Images/MainSails/SEMain.png)
+         BW3 MainSail
 
-### Swabby Oasis
+         ![SEMain](Images/MainSails/SEMain.png)
 
-   - `SOMainSail`
+      </details>
 
-      BW3 MainSail
+      <details>
+         <summary>Swabby Oasis</summary>
 
-      ![SOMainSail](Images/MainSails/SOMainSail.png)
+      - `SOMainSail`
 
-### UC
+         BW3 MainSail
 
-   - `PirateFrogMainSkin`
+         ![SOMainSail](Images/MainSails/SOMainSail.png)
 
-      BBB2 MainSail
+      </details>
 
-      ![PirateFrogMainSkin](Images/MainSails/PirateFrogMainSkin.png)
+      <details>
+         <summary>UC</summary>
+
+      - `PirateFrogMainSkin`
+
+         BBB2 MainSail
+
+         ![PirateFrogMainSkin](Images/MainSails/PirateFrogMainSkin.png)
+
+      </details> <!-- Team Sails -->
+
+   </details> <!-- Restricted -->
 
 </details>
