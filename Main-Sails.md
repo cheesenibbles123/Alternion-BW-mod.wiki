@@ -13,7 +13,9 @@
 
 <details>
    <summary>🔒 Restricted</summary> 
+
    <ul>
+
    <li> 
       <details>
          <summary>🎖️ Independants</summary> 
@@ -32,12 +34,13 @@
 
       </details>
    </li>
-   <li> 
-   <details> 
-      <summary>🛡️ Team Sails</summary>
 
-   <details>
-      <summary>🍻 SE</summary>
+   <li> 
+      <details> 
+         <summary>🛡️ Team Sails</summary>
+
+         <details>
+            <summary>🍻 SE</summary>
 
    - `SEMainSkin`
 
@@ -51,10 +54,10 @@
 
       ![SEMain](Images/MainSails/SEMain.png)
 
-   </details>
+         </details>
 
-   <details>
-      <summary>☂️ Swabby Oasis</summary>
+         <details>
+            <summary>☂️ Swabby Oasis</summary>
 
    - `SOMainSail`
 
@@ -62,10 +65,10 @@
 
       ![SOMainSail](Images/MainSails/SOMainSail.png)
 
-   </details>
+         </details>
 
-   <details>
-      <summary>☭ UC</summary>
+         <details>
+            <summary>☭ UC</summary>
 
    - `PirateFrogMainSkin`
 
@@ -73,10 +76,13 @@
 
       ![PirateFrogMainSkin](Images/MainSails/PirateFrogMainSkin.png)
 
-   </details>
+         </details>
+      </details>
    <!-- Team Sails -->
    </li>
+
    </ul>
+   
    </details>
    <!-- Restricted -->
 
