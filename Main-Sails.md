@@ -1,3 +1,11 @@
+<style>
+   .image {
+      width:1024px;
+      height:1024px;
+   }
+</style>
+
+
 ## Contents
 
 Restricted
@@ -27,7 +35,7 @@ Restricted
 
    - `csharpSkin`
 
-   ![csharpSkin](Images/MainSails/csharpSkin.png)
+   <img src="Images/MainSails/csharpSkin.png" class="image">
 
    - `spaceMainSkin`
 
