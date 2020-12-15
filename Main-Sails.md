@@ -41,8 +41,8 @@
       <details> 
          <summary>🛡️ Team Sails</summary>
 
-         <details>
-            <summary>🍻 SE</summary>
+            <details>
+               <summary>🍻 SE</summary>
 
    - `SEMainSkin`
 
@@ -56,7 +56,7 @@
 
       ![SEMain](Images/MainSails/SEMain.png)
 
-         </details>
+            </details>
 
          <details>
             <summary>☂️ Swabby Oasis</summary>
