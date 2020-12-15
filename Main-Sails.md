@@ -23,7 +23,8 @@ Restricted
 
    - `red`
 
-   - `blue`  <!-- Public -->
+   - `blue` 
+   <!-- Public -->
 
 </details>
 
@@ -35,7 +36,7 @@ Restricted
 
    - `csharpSkin`
 
-   <img src="Images/MainSails/csharpSkin.png" class="image">
+   <img src="Images/MainSails/csharpSkin.png" style="width:1024px;height:1024px;">
 
    - `spaceMainSkin`
 
@@ -87,8 +88,10 @@ Restricted
 
          ![PirateFrogMainSkin](Images/MainSails/PirateFrogMainSkin.png)
 
-      </details> <!-- Team Sails -->
+      </details>
+      <!-- Team Sails -->
 
-   </details> <!-- Restricted -->
+   </details>
+   <!-- Restricted -->
 
 </details>
