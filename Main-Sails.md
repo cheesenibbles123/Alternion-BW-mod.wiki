@@ -9,22 +9,23 @@ Restricted
    - [UC](#uc)
 
 <details>
-   <summary>Public</summary>
+   <summary>🔓 Public</summary>
 
    - `green`
 
    - `red`
 
    - `blue` 
+
    <!-- Public -->
 
 </details>
 
 <details>
-   <summary>Restricted</summary> 
+   <summary>🔒 Restricted</summary> 
 
    <details>
-      <summary>Independants</summary> 
+      <summary>🎖️ Independants</summary> 
 
    - `csharpMainSkin`
 
@@ -41,10 +42,10 @@ Restricted
    </details>
 
    <details> 
-      <summary>Team Sails</summary>
+      <summary>🛡️ Team Sails</summary>
 
    <details>
-      <summary>SE</summary>
+      <summary>🍻 SE</summary>
 
    - `SEMainSkin`
 
@@ -61,7 +62,7 @@ Restricted
    </details>
 
    <details>
-      <summary>Swabby Oasis</summary>
+      <summary>☂️ Swabby Oasis</summary>
 
    - `SOMainSail`
 
@@ -72,7 +73,7 @@ Restricted
    </details>
 
    <details>
-      <summary>UC</summary>
+      <summary>☭ UC</summary>
 
    - `PirateFrogMainSkin`
 
