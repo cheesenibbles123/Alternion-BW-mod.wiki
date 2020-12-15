@@ -13,24 +13,26 @@
 
 <details>
    <summary>🔒 Restricted</summary> 
-
-   <details style="margin-left: 5px;">
-      <summary>🎖️ Independants</summary> 
+   <ul>
+   <li> 
+      <details>
+         <summary>🎖️ Independants</summary> 
 
    - `csharpMainSkin`
 
-   ![csharpMainSkin](Images/MainSails/csharpSkin.png)
+      ![csharpMainSkin](Images/MainSails/csharpSkin.png)
 
    - `spaceMainSkin`
 
-   ![spaceMainSkin](Images/MainSails/spaceMainSkin.png)
+      ![spaceMainSkin](Images/MainSails/spaceMainSkin.png)
 
    - `spartanSails`
 
-   ![spartanSails](Images/MainSails/spartanSails.png)
+      ![spartanSails](Images/MainSails/spartanSails.png)
 
-   </details>
-
+      </details>
+   </li>
+   <li> 
    <details> 
       <summary>🛡️ Team Sails</summary>
 
@@ -73,7 +75,8 @@
 
    </details>
    <!-- Team Sails -->
-
+   </li>
+   </ul>
    </details>
    <!-- Restricted -->
 
