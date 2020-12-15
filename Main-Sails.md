@@ -1,3 +1,5 @@
+# This section has currently moved, you can visit the [new page](http://www.archiesbots.com/BlackwakeStuff/Wiki/Main-Sails.html) here
+
 <details>
    <summary>🔓 Public</summary>
 
