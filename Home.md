@@ -2,7 +2,7 @@ Welcome to the Alternion-BW-mod wiki!
 
 In here you will find information relating to this mod.
 
-![Alternion Image](https://github.com/cheesenibbles123/Alternion-BW-mod/blob/master/Images/bwCsharp.jpg)
+![Alternion Image](Images/bwCsharp.jpg)
 
 **Additional notes:**
  - All required files will be downloaded automatically by the mod when it runs
