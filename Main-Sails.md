@@ -33,7 +33,9 @@
       ![spartanSails](Images/MainSails/spartanSails.png)
 
       </details>
+
    </li>
+   <!-- Independants -->
 
    <li> 
       <details> 
@@ -78,11 +80,12 @@
 
          </details>
       </details>
-   <!-- Team Sails -->
+
    </li>
+   <!-- Team Sails -->
 
    </ul>
-   
+
    </details>
    <!-- Restricted -->
 
