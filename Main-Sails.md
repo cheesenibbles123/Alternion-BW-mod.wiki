@@ -1,4 +1,4 @@
-# This section is currently moving, you can visit the [new page](http://www.archiesbots.com/BlackwakeStuff/Wiki/About.html) here
+# This section is currently moving, you can visit the [new page](http://www.archiesbots.com/BlackwakeStuff/Wiki/Main-Sails.html) here
 
 <details>
    <summary>🔓 Public</summary>
