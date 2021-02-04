@@ -18,7 +18,7 @@
 
 - `csharpSkin`
 
-![csharpSkin](Images/NormalSails/csharpSkin.png)
+<img src="Images/NormalSails/csharpSkin.png" height="200" width="200">
 
 - `spaceSkin`
 
