@@ -22,16 +22,16 @@ These are rendered images, and not real ingame ones, ingame things are generally
 
 | Weapon | ID | Creator | Front | Rear |
 |:--:|:--:|:--:|:--:|:------:|
-| Annely Revolver | `annelyRevolver_blue` | Archie | <img src="Images/WeaponSkins/annelyRevolver_blue_front.png" height="240" width="135"> | <img src="Images/WeaponSkins/annelyRevolver_blue_rear.png" height="240" width="135"> |
-| **Axe + Rapier** | `axe_blue` | Archie | <img src="Images/WeaponSkins/axe_blue_front.png" height="240" width="135"> | <img src="Images/WeaponSkins/axe_blue_rear.png" height="240" width="135"> |
-| Duckfoot | `duckfoot_blue` | Archie | <img src="Images/WeaponSkins/duckfoot_blue_front.png" height="240" width="135"> | <img src="Images/WeaponSkins/duckfoot_blue_rear.png" height="240" width="135"> |
-| Hammer | `hammer_blue` | Archie | <img src="Images/WeaponSkins/hammer_blue_front.png" height="240" width="135"> | <img src="Images/WeaponSkins/hammer_blue_rear.png" height="240" width="135"> |
-| Hand Mortar | `handmortar_blue` | Archie | <img src="Images/WeaponSkins/hm_blue_front.png" height="240" width="135"> | <img src="Images/WeaponSkins/hm_blue_rear.png" height="240" width="135"> |
-| Matchlock Revolver | `matchlock_blue` | Archie | <img src="Images/WeaponSkins/matchlock_blue_front.png" height="240" width="135"> | <img src="Images/WeaponSkins/matchlock_blue_rear.png" height="240" width="135"> |
-| Musket | `musket_blue` | Archie | <img src="Images/WeaponSkins/musket_blue_front.png" height="240" width="135"> | <img src="Images/WeaponSkins/musket_blue_rear.png" height="240" width="135"> |
-| Nockgun | `nockgun_blue` | Archie | <img src="Images/WeaponSkins/nockgun_blue_front.png" height="240" width="135"> | <img src="Images/WeaponSkins/nockgun_blue_rear.png" height="240" width="135"> |
-| Pike | `matchlock_blue` | Archie | <img src="Images/WeaponSkins/pike_blue_front.png" height="240" width="135"> | <img src="Images/WeaponSkins/pike_blue_rear.png" height="240" width="135"> |
-| Tomahawk | `tomohawk_blue` | Archie | <img src="Images/WeaponSkins/tomohawk_blue_front.png" height="240" width="135"> | <img src="Images/WeaponSkins/tomohawk_blue_rear.png" height="240" width="135"> |
+| Annely Revolver | `annelyRevolver_blue` | Archie | <img src="Images/WeaponSkins/annelyRevolver_blue_front.png" height="135" width="240"> | <img src="Images/WeaponSkins/annelyRevolver_blue_rear.png" height="135" width="240"> |
+| **Axe + Rapier** | `axe_blue` | Archie | <img src="Images/WeaponSkins/axe_blue_front.png" height="135" width="240"> | <img src="Images/WeaponSkins/axe_blue_rear.png" height="135" width="240"> |
+| Duckfoot | `duckfoot_blue` | Archie | <img src="Images/WeaponSkins/duckfoot_blue_front.png" height="135" width="240"> | <img src="Images/WeaponSkins/duckfoot_blue_rear.png" height="135" width="240"> |
+| Hammer | `hammer_blue` | Archie | <img src="Images/WeaponSkins/hammer_blue_front.png" height="135" width="240"> | <img src="Images/WeaponSkins/hammer_blue_rear.png" height="135" width="240"> |
+| Hand Mortar | `handmortar_blue` | Archie | <img src="Images/WeaponSkins/hm_blue_front.png" height="135" width="240"> | <img src="Images/WeaponSkins/hm_blue_rear.png" height="135" width="240"> |
+| Matchlock Revolver | `matchlock_blue` | Archie | <img src="Images/WeaponSkins/matchlock_blue_front.png" height="135" width="240"> | <img src="Images/WeaponSkins/matchlock_blue_rear.png" height="135" width="240"> |
+| Musket | `musket_blue` | Archie | <img src="Images/WeaponSkins/musket_blue_front.png" height="135" width="240"> | <img src="Images/WeaponSkins/musket_blue_rear.png" height="135" width="240"> |
+| Nockgun | `nockgun_blue` | Archie | <img src="Images/WeaponSkins/nockgun_blue_front.png" height="135" width="240"> | <img src="Images/WeaponSkins/nockgun_blue_rear.png" height="135" width="240"> |
+| Pike | `matchlock_blue` | Archie | <img src="Images/WeaponSkins/pike_blue_front.png" height="135" width="240"> | <img src="Images/WeaponSkins/pike_blue_rear.png" height="135" width="240"> |
+| Tomahawk | `tomohawk_blue` | Archie | <img src="Images/WeaponSkins/tomohawk_blue_front.png" height="135" width="240"> | <img src="Images/WeaponSkins/tomohawk_blue_rear.png" height="135" width="240"> |
 
 ## Christmas
 
