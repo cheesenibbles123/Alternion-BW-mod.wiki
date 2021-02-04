@@ -16,12 +16,11 @@
 
 ## Independants
 | Name | ID | Image |
-|:----:|:--:|------:|
-| C #  | `csharpSkin` | <img src="Images/NormalSails/csharpSkin.png" height="200" width="200"> |
-- `csharpSkin`
+|:--:|:--:|:------:|
+| C # | `csharpSkin` | <img src="Images/NormalSails/csharpSkin.png" height="200" width="200"> |
+| Space | `spaceSkin` | <img src="Images/NormalSails/spaceSkin.png" height="200" width="200"> |
 
-<img src="Images/NormalSails/csharpSkin.png" height="200" width="200">
-
+<!--
 - `spaceSkin`
 
 ![spaceSkin](Images/NormalSails/spaceSkin.png)
@@ -29,6 +28,7 @@
 - `spartanSails`
 
 ![spartanSails](Images/NormalSails/spartanSails.png)
+-->
 
 ## Teams
 
