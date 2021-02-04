@@ -20,75 +20,18 @@ These are rendered images, and not real ingame ones, ingame things are generally
 
 ## Blue
 
-- Annely Revolver
-
-ID : `annelyRevolver_blue`
-
-![annelyRevolver_blue_front](Images/WeaponSkins/annelyRevolver_blue_front.png)
-![annelyRevolver_blue_rear](Images/WeaponSkins/annelyRevolver_blue_rear.png)
-
-- Axe + Rapier
-
-ID : `axe_blue`
-
-![axe_blue_front](Images/WeaponSkins/axe_blue_front.png)
-![axe_blue_rear](Images/WeaponSkins/axe_blue_rear.png)
-
-- Duckfoot
-
-ID : `duckfoot_blue`
-
-![duckfoot_blue_front](Images/WeaponSkins/duckfoot_blue_front.png)
-![duckfoot_blue_rear](Images/WeaponSkins/duckfoot_blue_rear.png)
-
-- Hammer
-
-ID : `hammer_blue`
-
-![hammer_blue_front](Images/WeaponSkins/hammer_blue_front.png)
-![hammer_blue_rear](Images/WeaponSkins/hammer_blue_rear.png)
-
-- HandMortar
-
-ID : `handmortar_blue`
-
-![handmortar_blue_front](Images/WeaponSkins/hm_blue_front.png)
-![handmortar_blue_rear](Images/WeaponSkins/hm_blue_rear.png)
-
-- Matchlock
-
-ID : `matchlock_blue`
-
-![matchlock_blue_front](Images/WeaponSkins/matchlock_blue_front.png)
-![matchlock_blue_rear](Images/WeaponSkins/matchlock_blue_rear.png)
-
-- Musket
-
-ID : `musket_blue`
-
-![musket_blue_front](Images/WeaponSkins/musket_blue_front.png)
-![musket_blue_rear](Images/WeaponSkins/musket_blue_rear.png)
-
-- Nockgun
-
-ID : `nockgun_blue`
-
-![nockgun_blue_front](Images/WeaponSkins/nockgun_blue_front.png)
-![nockgun_blue_rear](Images/WeaponSkins/nockgun_blue_rear.png)
-
-- Pike
-
-ID : `pike_blue`
-
-![pike_blue_front](Images/WeaponSkins/pike_blue_front.png)
-![pike_blue_rear](Images/WeaponSkins/pike_blue_rear.png)
-
-- Tomohawk
-
-ID : `tomohawk_blue`
-
-![tomohawk_blue_front](Images/WeaponSkins/tomohawk_blue_front.png)
-![tomohawk_blue_rear](Images/WeaponSkins/tomohawk_blue_rear.png)
+| Weapon | ID | Creator | Front | Rear |
+|:--:|:--:|:--:|:--:|:------:|
+| Annely Revolver | `annelyRevolver_blue` | Archie | <img src="Images/WeaponSkins/annelyRevolver_blue_front.png" height="200" width="200"> | <img src="Images/WeaponSkins/annelyRevolver_blue_rear.png" height="200" width="200"> |
+| **Axe + Rapier** | `axe_blue` | Archie | <img src="Images/WeaponSkins/axe_blue_front.png" height="200" width="200"> | <img src="Images/WeaponSkins/axe_blue_rear.png" height="200" width="200"> |
+| Duckfoot | `duckfoot_blue` | Archie | <img src="Images/WeaponSkins/duckfoot_blue_front.png" height="200" width="200"> | <img src="Images/WeaponSkins/duckfoot_blue_rear.png" height="200" width="200"> |
+| Hammer | `hammer_blue` | Archie | <img src="Images/WeaponSkins/hammer_blue_front.png" height="200" width="200"> | <img src="Images/WeaponSkins/hammer_blue_rear.png" height="200" width="200"> |
+| Hand Mortar | `handmortar_blue` | Archie | <img src="Images/WeaponSkins/hm_blue_front.png" height="200" width="200"> | <img src="Images/WeaponSkins/hm_blue_rear.png" height="200" width="200"> |
+| Matchlock Revolver | `matchlock_blue` | Archie | <img src="Images/WeaponSkins/matchlock_blue_front.png" height="200" width="200"> | <img src="Images/WeaponSkins/matchlock_blue_rear.png" height="200" width="200"> |
+| Musket | `musket_blue` | Archie | <img src="Images/WeaponSkins/musket_blue_front.png" height="200" width="200"> | <img src="Images/WeaponSkins/musket_blue_rear.png" height="200" width="200"> |
+| Nockgun | `nockgun_blue` | Archie | <img src="Images/WeaponSkins/nockgun_blue_front.png" height="200" width="200"> | <img src="Images/WeaponSkins/nockgun_blue_rear.png" height="200" width="200"> |
+| Pike | `matchlock_blue` | Archie | <img src="Images/WeaponSkins/pike_blue_front.png" height="200" width="200"> | <img src="Images/WeaponSkins/pike_blue_rear.png" height="200" width="200"> |
+| Tomahawk | `tomohawk_blue` | Archie | <img src="Images/WeaponSkins/tomohawk_blue_front.png" height="200" width="200"> | <img src="Images/WeaponSkins/tomohawk_blue_rear.png" height="200" width="200"> |
 
 ## Christmas
 
