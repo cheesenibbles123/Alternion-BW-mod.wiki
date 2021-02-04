@@ -15,7 +15,9 @@
 # Restricted
 
 ## Independants
-
+| Name | ID | Image |
+|:----:|:--:|------:|
+| C #  | `csharpSkin` | <img src="Images/NormalSails/csharpSkin.png" height="200" width="200"> |
 - `csharpSkin`
 
 <img src="Images/NormalSails/csharpSkin.png" height="200" width="200">
