@@ -15,6 +15,7 @@
 # Restricted
 
 ## Independants
+
 | Name | ID | Creator | Image |
 |:--:|:--:|:--:|:------:|
 | C # | `csharpSkin` | Archie | <img src="Images/NormalSails/csharpSkin.png" height="200" width="200"> |
@@ -33,15 +34,13 @@
 ## Teams
 
 ### SE
-   - `SESec`
-   
-   BW3 sail
 
-   ![SESec](Images/NormalSails/SESec.png)
+| First Used | ID | Creator | Image |
+|:--:|:--:|:--:|:------:|
+| BalanceWake 3 | `SESec` | LOtter | <img src="Images/NormalSails/SESec.png" height="200" width="200"> |
 
 ### UC
-   - `PirateFrogSkin`
 
-   BBB2 Sail
-
-   ![PirateFrogSkin](Images/NormalSails/PirateFrogSkin.png)
+| First Used | ID | Creator | Image |
+|:--:|:--:|:--:|:------:|
+| Buccaneer Bay Brawl 2 | `PirateFrogSkin` | **TBD** | <img src="Images/NormalSails/PirateFrogSkin.png" height="200" width="200"> |
