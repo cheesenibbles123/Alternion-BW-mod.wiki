@@ -15,10 +15,10 @@
 # Restricted
 
 ## Independants
-| Name | ID | Image |
-|:--:|:--:|:------:|
-| C # | `csharpSkin` | <img src="Images/NormalSails/csharpSkin.png" height="200" width="200"> |
-| Space | `spaceSkin` | <img src="Images/NormalSails/spaceSkin.png" height="200" width="200"> |
+| Name | ID | Creator | Image |
+|:--:|:--:|:--:|:------:|
+| C # | `csharpSkin` | Archie | <img src="Images/NormalSails/csharpSkin.png" height="200" width="200"> |
+| Space | `spaceSkin` | Space Shark | <img src="Images/NormalSails/spaceSkin.png" height="200" width="200"> |
 
 <!--
 - `spaceSkin`
