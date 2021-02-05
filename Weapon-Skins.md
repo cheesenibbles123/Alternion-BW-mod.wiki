@@ -86,59 +86,17 @@ These are rendered images, and not real ingame ones, ingame things are generally
 
 ## Royal
 
-- Annely Revolver
-
-ID : `annelyRevolver_royal`
-
-![annelyRevolver_royal_front](Images/WeaponSkins/annely_royal_front.png)
-![annelyRevolver_royal_rear](Images/WeaponSkins/annely_royal_rear.png)
-
-- Axe
-
-ID : `axe_royal`
-
-![axe_royal_front](Images/WeaponSkins/axe_royal_front.png)
-![axe_royal_rear](Images/WeaponSkins/axe_royal_rear.png)
-
-- Dagger
-
-ID : `dagger_royal`
-
-- Duckfoot
-
-ID : `duckfoot_royal`
-
-![duckfoot_royal_front](Images/WeaponSkins/duckfoot_royal_front.png)
-![duckfoot_royal_rear](Images/WeaponSkins/duckfoot_royal_rear.png)
-
-- Grenade
-
-ID : `grenade_royal`
-
-- Musket
-
-ID : `musket_royal`
-
-![musket_royal_front](Images/WeaponSkins/musket_royal_front.png)
-![musket_royal_rear](Images/WeaponSkins/musket_royal_rear.png)
-
-- Nockgun
-
-ID : `nockgun_royal`
-
-![nockgun_royal_front](Images/WeaponSkins/nockgun_royal_front.png)
-![nockgun_royal_rear](Images/WeaponSkins/nockgun_royal_rear.png)
-
-- Pike
-
-ID : `pike_royal`
-
-![pike_royal_front](Images/WeaponSkins/pike_royal_front.png)
-![pike_royal_rear](Images/WeaponSkins/pike_royal_rear.png)
-
-- Rapier
-
-ID : `rapier_royal`
+| Weapon | ID | Creator | Front | Rear |
+|:---:|:---:|:---:|:-------:|:-------:|
+| Annely Revolver | `annelyRevolver_royal` | Archie | <img src="Images/WeaponSkins/annely_royal_front.png" height="135" width="240"> | <img src="Images/WeaponSkins/annely_royal_rear.png" height="135" width="240"> |
+| **Axe + Rapier** | `axe_royal` | Archie | <img src="Images/WeaponSkins/axe_royal_front.png" height="135" width="240"> | <img src="Images/WeaponSkins/axe_royal_rear.png" height="135" width="240"> |
+| Dagger | `dagger_royal` | Archie | N/A | N/A |
+| Duckfoot | `duckfoot_royal` | Archie | <img src="Images/WeaponSkins/duckfoot_royal_front.png" height="135" width="240"> | <img src="Images/WeaponSkins/duckfoot_royal_rear.png" height="135" width="240"> |
+| Grenade | `grenade_royal` | Archie | N/A | N/A |
+| Musket | `musket_royal` | Archie | <img src="Images/WeaponSkins/musket_royal_front.png" height="135" width="240"> | <img src="Images/WeaponSkins/musket_royal_rear.png" height="135" width="240"> |
+| Nockgun | `musket_royal` | Archie | <img src="Images/WeaponSkins/nockgun_royal_front.png" height="135" width="240"> | <img src="Images/WeaponSkins/nockgun_royal_rear.png" height="135" width="240"> |
+| Pike | `musket_royal` | Archie | <img src="Images/WeaponSkins/pike_royal_rear.png" height="135" width="240"> | <img src="Images/WeaponSkins/pike_royal_rear.png" height="135" width="240"> |
+| Rapier | `rapier_royal` | Archie | N/A | N/A |
 
 # Restricted
 
