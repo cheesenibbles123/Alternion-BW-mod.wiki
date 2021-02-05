@@ -13,6 +13,10 @@
 
 [Restriced](#restricted)
 
+[Other](#other)
+- [Notes](#notes)
+- [Contributors](#contributors)
+
 ### NOTE
 These are rendered images, and not real ingame ones, ingame things are generally reasonably darker
 
@@ -101,3 +105,14 @@ These are rendered images, and not real ingame ones, ingame things are generally
 # Restricted
 
 - N/A
+
+# Other
+
+## Notes
+
+Weapon names in **Bold** are subject to change with future updates
+
+## Contributors
+
+- Archie
+   - Blue, Christmas, Diamond, Inverted, Mosaic, Red, Royal
