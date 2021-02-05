@@ -1,18 +1,15 @@
+## Contents
+
+[Public](#public)
+
+[Restricted](#restricted)
+
 # Public
 
-### Gold Cannons
-
-Item ID: `gold_bracing`
-
-![Cannon Gold Bracing](Images/Cannons/goldbracing_front.png)
-![Cannon Gold Bracing](Images/Cannons/goldbracing_rear.png)
-
-### Diamond Cannons
-
-Item ID: `diamond_bracing`
-
-![Cannon Diamond Bracing](Images/Cannons/diamondbracing_front.png)
-![Cannon Diamond Bracing](Images/Cannons/diamondbracing_rear.png)
+| Name | ID | Creator | Front | Rear |
+|:--:|:--:|:--:|:------:|
+| Gold Cannons | `gold_bracing` | Archie | <img src="Images/Cannons/goldbracing_front.png" height="200" width="200"> | <img src="Images/Cannons/goldbracing_rear.png" height="200" width="200"> |
+| Diamond Cannons | `diamond_bracing` | Archie | <img src="Images/Cannons/diamondbracing_front.png" height="200" width="200"> | <img src="Images/Cannons/diamondbracing_rear.png" height="200" width="200"> |
 
 # Restricted
 
