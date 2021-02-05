@@ -72,26 +72,11 @@ These are rendered images, and not real ingame ones, ingame things are generally
 
 ## Mosaic
 
-- Axe
-
-ID : `axe_mosaic`
-
-![axe_mosaic_front](Images/WeaponSkins/axe_mosaic_front.png)
-![axe_mosaic_rear](Images/WeaponSkins/axe_mosaic_rear.png)
-
-- Blunderbuss
-
-ID : `blunderbuss_mosaic`
-
-![blunderbuss_mosaic_front](Images/WeaponSkins/blunderbuss_mosaic_front.png)
-![blunderbuss_mosaic_rear](Images/WeaponSkins/blunderbuss_mosaic_rear.png)
-
-- HandMortar
-
-ID : `handmortar_mosaic`
-
-![handmortar_mosaic_front](Images/WeaponSkins/hm_mosaic_front.png)
-![handmortar_mosaic_rear](Images/WeaponSkins/hm_mosaic_rear.png)
+| Weapon | ID | Creator | Front | Rear |
+|:---:|:---:|:---:|:-------:|:-------:|
+| Axe | `axe_mosaic` | Archie | <img src="Images/WeaponSkins/axe_mosaic_front.png" height="135" width="240"> | <img src="Images/WeaponSkins/axe_mosaic_rear.png" height="135" width="240"> |
+| Blunderbuss | `blunderbuss_mosaic` | Archie | <img src="Images/WeaponSkins/blunderbuss_mosaic_front.png" height="135" width="240"> | <img src="Images/WeaponSkins/blunderbuss_mosaic_rear.png" height="135" width="240"> |
+| Hand Mortar | `handmortar_mosaic` | Archie | <img src="Images/WeaponSkins/hm_mosaic_front.png" height="135" width="240"> | <img src="Images/WeaponSkins/hm_mosaic_rear.png" height="135" width="240"> |
 
 ## Red
 
