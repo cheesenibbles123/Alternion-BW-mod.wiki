@@ -16,13 +16,10 @@
 
 # Public
 
-- `Ice`
-
-![Ice](Images/Badges/Ice.png)
-
-- `magma`
-
-![magma](Images/Badges/magma.png)
+| Name | ID | Badge |
+|:---:|:---:|:----:|:-------:|
+| Ice | `Ice` | <img src="Images/Badges/Ice.png"> |
+| magma | `magma` | <img src="Images/Badges/magma.png"> |
 
 # Restricted
 
