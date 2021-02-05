@@ -28,135 +28,63 @@
 
 ## Unique Badges
 
-These are only handed out for assisting in testing as their respective descriptions will say.
-
-- `Halo`
-
-![halo](Images/Badges/Halo.png)
-
-Given to Spartan for assisting with testing
-
-- `HM`
-
-![HM](Images/Badges/HM.png)
-
-Given to Infiningen for assisting with testing
-
-- `modder`
-
-![modder](Images/Badges/modder.png)
-
-Given to those who have made mods for the game
-
-- `rocket`
-
-![rocket](Images/Badges/rocket.png)
-
-Given to Westy for assisting with testing
-
-- `shark`
-
-![shark](Images/Badges/shark.png)
-
-Given to Space Shark for assisting with testing
-
-- `swivel`
-
-![swivel](Images/Badges/swivel.png)
-
-Given to Pernati for assisting with testing
+| Name | ID | Badge | Description |
+|:---:|:---:|:----:|:-------:|
+| Halo | `Halo` | <img src="Images/Badges/Halo.png"> | Given to Spartan for assisting with testing |
+| Hand Mortar | `HM` | <img src="Images/Badges/HM.png"> | Given to Infiningen for assisting with testing |
+| Modder | `modder` | <img src="Images/Badges/modder.png"> | Given to those who have made mods for the game |
+| Rocket | `rocket` | <img src="Images/Badges/rocket.png"> | Given to Westy for assisting with testing |
+| Shark | `shark` | <img src="Images/Badges/shark.png"> | Given to Space Shark for assisting with testing |
+| Swivel | `swivel` | <img src="Images/Badges/swivel.png"> | Given to Pernati for assisting with testing (Not that they knew they were assisting) |
 
 ## Event Badges
-These are only handed out for special occasions as their respective descriptions will say.
 
-- `AxeBadge`
-
-![AxeBadge](Images/Badges/AxeBadge.png)
-
-Given to those who participated on the team who in **Balancewake 1** used an axe
-
-- `Frog`
-
-![Frog](Images/Badges/Frog.png)
-
-Given to the frog crew for being a meme
+| Name | ID | Badge | Description |
+|:---:|:---:|:----:|:-------:|
+| AXE AXE AXE | `AxeBadge` | <img src="Images/Badges/AxeBadge.png"> | Given to those who participated on the team who in **Balancewake 1** used an axe |
+| Frog | `Frog` | <img src="Images/Badges/Frog.png"> | Given to the frog crew for being a meme |
 
 ## Team Badges
 
 ### AF
 
-   - `AF`
-
-      Starting AF badge
-
-      ![AF](Images/Badges/AF.png)
-
-      From event: Balancewake 3
+| Name | ID | Badge | First Used |
+|:---:|:---:|:----:|:-------:|
+| Starting AF badge | `AF` | <img src="Images/Badges/AF.png"> | Balancewake 3 |
 
 ### Candelight Cove
-
-   - `CC`
-
-      Starting CC badge
-
-      ![CC](Images/Badges/CC.png)
-
-      From event: Buccaneer Bay Brawl 2
+   
+| Name | ID | Badge | First Used |
+|:---:|:---:|:----:|:-------:|
+| Starting CC badge | `CC` | <img src="Images/Badges/CC.png"> | Buccaneer Bay Brawl 2 |
 
 ### Great Tortuga
 
-   - `GT`
-
-      Starting GT badge
-
-      ![GT](Images/Badges/GT.png)
-
-      From event: Buccaneer Bay Brawl 2
+| Name | ID | Badge | First Used |
+|:---:|:---:|:----:|:-------:|
+| Starting GT badge | `GT` | <img src="Images/Badges/GT.png"> | Buccaneer Bay Brawl 2 |
 
 ### Rub My Duckies
 
-   - `RMD`
-
-      Starting RMD badge
-
-      ![RMD](Images/Badges/RMD.png)
-
-      From event: Buccaneer Bay Brawl 2
+| Name | ID | Badge | First Used |
+|:---:|:---:|:----:|:-------:|
+| Starting RMD badge | `RMD` | <img src="Images/Badges/RMD.png"> | Buccaneer Bay Brawl 2 |
 
 ### SE
 
-   - `SE`
- 
-      Starting SE badge
-
-      ![SE](Images/Badges/SE.png)
-
-      From event: Buccaneer Bay Brawl 2
-
-   - `SE2`
- 
-      Second iteration of the SE badge
-
-      ![SE2](Images/Badges/SE2.png)
-
-      From event: Balancewake 3
+| Name | ID | Badge | First Used |
+|:---:|:---:|:----:|:-------:|
+| Starting SE badge | `SE` | <img src="Images/Badges/SE.png"> | Buccaneer Bay Brawl 2 |
+| Second iteration of the SE badge | `SE2` | <img src="Images/Badges/SE2.png"> | Balancewake 3 |
 
 ### Swabby Oasis
-   
-   - `SO`
 
-      Starting Swabby Oasis Badge
-
-      ![SO](Images/Badges/SO.png)
-
-      From event: Balancewake 3
+| Name | ID | Badge | First Used |
+|:---:|:---:|:----:|:-------:|
+| Starting SO badge | `SO` | <img src="Images/Badges/SO.png"> | Balancewake 3 |
 
 ### UC
 
-   - `UC`
-
-      Starting UC badge
-
-      ![UC](Images/Badges/UC.png)
-
-      From event: Buccaneer Bay Brawl 2
+| Name | ID | Badge | First Used |
+|:---:|:---:|:----:|:-------:|
+| Starting UC badge | `UC` | <img src="Images/Badges/UC.png"> | Buccaneer Bay Brawl 2 |
