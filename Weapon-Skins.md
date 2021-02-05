@@ -21,7 +21,7 @@ These are rendered images, and not real ingame ones, ingame things are generally
 ## Blue
 
 | Weapon | ID | Creator | Front | Rear |
-|:--:|:--:|:--:|:--:|:------:|
+|:---:|:---:|:---:|:-------:|:-------:|
 | Annely Revolver | `annelyRevolver_blue` | Archie | <img src="Images/WeaponSkins/annelyRevolver_blue_front.png" height="135" width="240"> | <img src="Images/WeaponSkins/annelyRevolver_blue_rear.png" height="135" width="240"> |
 | **Axe + Rapier** | `axe_blue` | Archie | <img src="Images/WeaponSkins/axe_blue_front.png" height="135" width="240"> | <img src="Images/WeaponSkins/axe_blue_rear.png" height="135" width="240"> |
 | Duckfoot | `duckfoot_blue` | Archie | <img src="Images/WeaponSkins/duckfoot_blue_front.png" height="135" width="240"> | <img src="Images/WeaponSkins/duckfoot_blue_rear.png" height="135" width="240"> |
@@ -35,63 +35,21 @@ These are rendered images, and not real ingame ones, ingame things are generally
 
 ## Christmas
 
-- Annely
-
-ID : `annelyRevolver_christmas`
-
-- Axe
-
-ID : `axe_christmas`
-
-- Blunderbuss
-
-ID : `blunderbuss_christmas`
-
-- Cutlass
-
-ID: `cutlass_christmas`
-
-- Dagger
-
-ID : `dagger_christmas`
-
-- Duckfoot
-
-ID : `duckfoot_christmas`
-
-![duckfoot_christmas](Images/WeaponSkins/duckfoot_christmas.png)
-
-- Grenade
-
-ID : `grenade_christmas`
-
-- Handmortar
-
-ID : `handmortar_christmas`
-
-- Musket
-
-ID : `musket_christmas`
-
-![musket_christmas](Images/WeaponSkins/musket_christmas.png)
-
-- Nockgun
-
-ID : `nockgun_christmas`
-
-![nockgun_christmas](Images/WeaponSkins/nockgun_christmas.png)
-
-- Pike
-
-ID : `pike_christmas`
-
-- Rapier
-
-ID : `rapier_christmas`
-
-- Short Pistol
-
-ID : `shortPistol_christmas`
+| Weapon | ID | Creator | Front | Rear |
+|:---:|:---:|:---:|:-------:|:-------:|
+| Annely Revolver | `annelyRevolver_christmas` | Archie | N/A | N/A |
+| **Axe + Rapier** | `axe_christmas` | Archie | N/A | N/A |
+| Blunderbuss | `blunderbuss_christmas` | Archie | N/A | N/A |
+| Cutlass | `cutlass_christmas` | Archie | N/A | N/A |
+| Dagger | `dagger_christmas` | Archie | N/A | N/A |
+| Duckfoot | `duckfoot_christmas` | Archie | <img src="Images/WeaponSkins/duckfoot_christmas.png" height="135" width="240"> | <img src="Images/WeaponSkins/duckfoot_christmas.png" height="135" width="240"> |
+| Grenade | `grenade_christmas` | Archie | N/A | N/A |
+| Hand Mortar | `handmortar_christmas` | Archie | N/A | N/A |
+| Musket | `musket_christmas` | Archie | <img src="Images/WeaponSkins/musket_christmas.png" height="135" width="240"> | <img src="Images/WeaponSkins/musket_christmas.png" height="135" width="240"> |
+| Nockgun | `nockgun_christmas` | Archie | <img src="Images/WeaponSkins/nockgun_christmas.png" height="135" width="240"> | <img src="Images/WeaponSkins/nockgun_christmas.png" height="135" width="240"> |
+| Pike | `pike_christmas` | Archie | N/A | N/A |
+| Rapier | `rapier_christmas` | Archie | N/A | N/A |
+| Short Pistol | `shortPistol_christmas` | Archie | N/A | N/A |
 
 ## Diamond
 
