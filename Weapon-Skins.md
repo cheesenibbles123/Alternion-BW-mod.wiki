@@ -53,66 +53,22 @@ These are rendered images, and not real ingame ones, ingame things are generally
 
 ## Diamond
 
-- Duckfoot
-
-ID : `duckfoot_diamond`
-
-![duckfoot_diamond_front](Images/WeaponSkins/duckfoot_diamond_front.png)
-![duckfoot_diamond_rear](Images/WeaponSkins/duckfoot_diamond_rear.png)
-
-- Musket
-
-ID : `musket_diamond`
-
-![musket_diamond_front](Images/WeaponSkins/musket_diamond_front.png)
-![musket_diamond_rear](Images/WeaponSkins/musket_diamond_rear.png)
-
-- Nockgun
-
-ID : `nockgun_diamond`
-
-![nockgun_diamond_front](Images/WeaponSkins/nockgun_diamond_front.png)
-![nockgun_diamond_rear](Images/WeaponSkins/nockgun_diamond_rear.png)
+| Weapon | ID | Creator | Front | Rear |
+|:---:|:---:|:---:|:-------:|:-------:|
+| Duckfoot | `duckfoot_diamond` | Archie | <img src="Images/WeaponSkins/duckfoot_diamond_front.png" height="135" width="240"> | <img src="Images/WeaponSkins/duckfoot_diamond_rear.png" height="135" width="240"> |
+| Musket | `musket_diamond` | Archie | <img src="Images/WeaponSkins/musket_diamond_front.png" height="135" width="240"> | <img src="Images/WeaponSkins/musket_diamond_rear.png" height="135" width="240"> |
+| Nockgun | `nockgun_diamond` | Archie | <img src="Images/WeaponSkins/nockgun_diamond_front.png" height="135" width="240"> | <img src="Images/WeaponSkins/nockgun_diamond_rear.png" height="135" width="240"> |
 
 ## Inverted
 
-- Axe
-
-ID : `axe_inverted`
-
-![axe_invert_front](Images/WeaponSkins/axe_invert_front.png)
-![axe_invert_rear](Images/WeaponSkins/axe_invert_rear.png)
-
-- Blunderbuss
-
-ID : `blunderbuss_inverted`
-
-![blunderbuss_invert_front](Images/WeaponSkins/blunderbuss_inverted_front.png)
-![blunderbuss_invert_rear](Images/WeaponSkins/blunderbuss_inverted_rear.png)
-
-- Musket
-
-ID : `musket_inverted`
-
-![musket_invert_front](Images/WeaponSkins/musket_invert_front.png)
-![musket_invert_rear](Images/WeaponSkins/musket_invert_rear.png)
-
-- Nockgun
-
-ID : `nockgun_inverted`
-
-![nockgun_invert_front](Images/WeaponSkins/nockgun_invert_front.png)
-![nockgun_invert_rear](Images/WeaponSkins/nockgun_invert_rear.png)
-
-- Tea
-
-ID : `teaCup_inverted`
-
-![teaCup_inverted](Images/WeaponSkins/teacup_inverted.png)
-
-- Spyglass
-
-ID : `spyglass_inverted`
+| Weapon | ID | Creator | Front | Rear |
+|:---:|:---:|:---:|:-------:|:-------:|
+| **Axe + Rapier** | `axe_blue` | Archie | <img src="Images/WeaponSkins/axe_invert_front.png" height="135" width="240"> | <img src="Images/WeaponSkins/axe_invert_rear.png" height="135" width="240"> |
+| Blunderbuss | `blunderbuss_inverted` | Archie | <img src="Images/WeaponSkins/blunderbuss_inverted_front.png" height="135" width="240"> | <img src="Images/WeaponSkins/blunderbuss_inverted_rear.png" height="135" width="240"> |
+| Musket | `musket_inverted` | Archie | <img src="Images/WeaponSkins/musket_invert_front.png" height="135" width="240"> | <img src="Images/WeaponSkins/musket_invert_rear.png" height="135" width="240"> |
+| Nockgun | `nockgun_blue` | Archie | <img src="Images/WeaponSkins/nockgun_invert_front.png" height="135" width="240"> | <img src="Images/WeaponSkins/nockgun_invert_rear.png" height="135" width="240"> |
+| Tea | `teaCup_inverted` | Archie | <img src="Images/WeaponSkins/teacup_inverted.png" height="135" width="240"> | N/A |
+| Spyglass | `spyglass_inverted` | Archie | N/A | N/A |
 
 ## Mosaic
 
