@@ -114,5 +114,9 @@ Weapon names in **Bold** are subject to change with future updates
 
 ## Contributors
 
-- Archie
-   - Blue, Christmas, Diamond, Inverted, Mosaic, Red, Royal
+<details>
+	<summary>Archie</summary>
+
+   Blue, Christmas, Diamond, Inverted, Mosaic, Red, Royal
+
+</details>
