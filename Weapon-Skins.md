@@ -80,12 +80,9 @@ These are rendered images, and not real ingame ones, ingame things are generally
 
 ## Red
 
-- Musket
-
-ID : `musket_red`
-
-![musket_red_front](Images/WeaponSkins/musket_red_front.png)
-![musket_red_rear](Images/WeaponSkins/musket_red_rear.png)
+| Weapon | ID | Creator | Front | Rear |
+|:---:|:---:|:---:|:-------:|:-------:|
+| Musket | `musket_red` | Archie | <img src="Images/WeaponSkins/musket_red_front.png" height="135" width="240"> | <img src="Images/WeaponSkins/musket_red_rear.png" height="135" width="240"> |
 
 ## Royal
 
