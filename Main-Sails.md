@@ -1,94 +1,44 @@
-# This section has moved, you can visit the [new page](http://www.archiesbots.com/BlackwakeStuff/Wiki/Main-Sails.html) here
+## Contents
 
-<details>
-   <summary>🔓 Public</summary>
+[Public](#public)
 
-   - `green`
+[Restricted](#restricted)
+- [Independants](#independants)
+- [Teams](#teams)
+   - [SE](#se)
+   - [SO](#so)
 
-   - `red`
+# Public
 
-   - `blue` 
+- N/A
 
-   <!-- Public -->
+# Restricted
 
-</details>
+## Independant
 
-<details>
-   <summary>🔒 Restricted</summary> 
+| Name | ID | Creator | Image |
+|:--:|:--:|:--:|:------:|
+| C # | `csharpMainSkin` | Archie | <img src="Images/MainSails/csharpSkin.png" height="200" width="200"> |
+| Space | `spaceMainSkin` | Space Shark | <img src="Images/MainSails/spaceMainSkin.png" height="200" width="200"> |
+| Spartans | `spartanSails` | Spartan | <img src="Images/MainSails/spartanSails.png" height="200" width="200"> |
 
-   <ul>
+## Teams
 
-   <li> 
-      <details>
-         <summary>🎖️ Independants</summary> 
+### SE
 
-   - `csharpMainSkin`
+| First Used | ID | Creator | Image |
+|:--:|:--:|:--:|:------:|
+| Buccaneer Bay Brawl 2 | `SEMainSkin` |  **TBD** | <img src="Images/MainSails/SEMainSkin.png" height="200" width="200"> |
+| Balancewake 3 | `SEMain` |  **TBD** | <img src="Images/MainSails/SEMain.png" height="200" width="200"> |
 
-      ![csharpMainSkin](Images/MainSails/csharpSkin.png)
+### SO
 
-   - `spaceMainSkin`
+| First Used | ID | Creator | Image |
+|:--:|:--:|:--:|:------:|
+| Balancewake 3 | `SOMainSail` |  **TBD** | <img src="Images/MainSails/SOMainSail.png" height="200" width="200"> |
 
-      ![spaceMainSkin](Images/MainSails/spaceMainSkin.png)
+### UC
 
-   - `spartanSails`
-
-      ![spartanSails](Images/MainSails/spartanSails.png)
-
-      </details>
-
-   </li>
-   <!-- Independants -->
-
-   <li> 
-      <details> 
-         <summary>🛡️ Team Sails</summary>
-
-            <details>
-               <summary>🍻 SE</summary>
-
-   - `SEMainSkin`
-
-      BBB2 MainSail
-
-      ![SEMainSkin](Images/MainSails/SEMainSkin.png)
-
-   - `SEMain`
-
-      BW3 MainSail
-
-      ![SEMain](Images/MainSails/SEMain.png)
-
-            </details>
-
-         <details>
-            <summary>☂️ Swabby Oasis</summary>
-
-   - `SOMainSail`
-
-      BW3 MainSail
-
-      ![SOMainSail](Images/MainSails/SOMainSail.png)
-
-         </details>
-
-         <details>
-            <summary>☭ UC</summary>
-
-   - `PirateFrogMainSkin`
-
-      BBB2 MainSail
-
-      ![PirateFrogMainSkin](Images/MainSails/PirateFrogMainSkin.png)
-
-         </details>
-      </details>
-
-   </li>
-   <!-- Team Sails -->
-
-   </ul>
-
-   </details>
-   <!-- Restricted -->
-
-</details>
+| First Used | ID | Creator | Image |
+|:--:|:--:|:--:|:------:|
+| Buccaneer Bay Brawl 2 | `PirateFrogMainSkin` |  **TBD** | <img src="Images/MainSails/PirateFrogMainSkin.png" height="200" width="200"> |
