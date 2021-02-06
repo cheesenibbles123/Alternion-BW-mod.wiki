@@ -29,7 +29,7 @@ To register your steam and discord accounts, simply contact me **Archie the inve
 
 Lists a menu with all of the available features, as well as an example of how to use them. You can call help on each available feature to get a response of what it does.
 
-Usage example(s): `;Blackwake Alternion Help`, `;Blackwake Alternion Help ListBadges`
+Usage example(s): `;Alternion Help`, `;Alternion Help ListBadges`
 
 Result(s):
 
@@ -41,7 +41,7 @@ Result(s):
 
 This command will list an overview of your currently equipped loadout.
 
-Usage example: `;Blackwake Alternion Overview`
+Usage example: `;Alternion Overview`
 
 Result:
 
@@ -51,7 +51,7 @@ Result:
 
 This command lets you assign a new item to your currently equipped list, each item counts as it's own category, so I will attach an example of several options below:
 
-Usage example(s): `;Blackwake Alternion Assign Badge Ice`, `;Blackwake Alternion Assign Sail csharpSkin`, `;Blackwake Alternion Assign MainSail csharpSkin`, `;Blackwake Alternion Assign musket musket_royal`, `;Blackwake Alternion Assign duckfoot duckfoot_diamond`
+Usage example(s): `;Alternion Assign Badge Ice`, `;Alternion Assign Sail csharpSkin`, `;Alternion Assign MainSail csharpMainSkin`, `;Alternion Assign musket musket_royal`, `;Alternion Assign duckfoot duckfoot_diamond`
 
 Result(s):
 
@@ -62,7 +62,7 @@ Result(s):
 ***Commands being used***
 
 ![Oliverbot Badge Assign](Images/OliverbotIntegration/assignice.PNG)
-![Oliverbot Sail Assign](Images/OliverbotIntegration/assignice.PNG)
+![Oliverbot Sail Assign](Images/OliverbotIntegration/assignsail.PNG)
 ![Oliverbot Main Sail Assign](Images/OliverbotIntegration/assignmainsail.PNG)
 ![Oliverbot Musket Assign](Images/OliverbotIntegration/assignmusket.PNG)
 ![Oliverbot Duckfoot Assign](Images/OliverbotIntegration/assignduckfoot.PNG)
