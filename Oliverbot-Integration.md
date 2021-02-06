@@ -51,7 +51,7 @@ Result:
 
 This command lets you assign a new item to your currently equipped list, each item counts as it's own category, so I will attach an example of several options below:
 
-Usage example(s): `;Alternion Assign Badge Ice`, `;Alternion Assign Sail csharpSkin`, `;Alternion Assign MainSail csharpMainSkin`, `;Alternion Assign musket musket_royal`, `;Alternion Assign duckfoot duckfoot_diamond`
+Usage example(s): `;Alternion Assign Badge Ice`, `;Alternion Assign Sail csharpSkin`, `;Alternion Assign MainSail cSharpMainSkin`, `;Alternion Assign musket musket_royal`, `;Alternion Assign duckfoot duckfoot_diamond`
 
 Result(s):
 
