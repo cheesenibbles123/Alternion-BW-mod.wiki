@@ -52,7 +52,7 @@
 
 ## Notes
 
-Weapon names in **Bold** are subject to change with future updates
+Creator names in **Bold** are subject to change with future updates
 
 ## Contributors
 
