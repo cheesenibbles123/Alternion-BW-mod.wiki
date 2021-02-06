@@ -14,7 +14,7 @@ Oliverbot has commands that let you update and view you current setup within the
       - [Main Sails](#listmainsails)
       - [Weapons](#listweapons)
 
-(Item Types](#item-types)
+[Item Types](#item-types)
    - [Ship](#ship)
    - [Personal](#personal)
       - [Primary](#primary-weapons)
