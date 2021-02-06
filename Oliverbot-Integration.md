@@ -77,37 +77,40 @@ Result(s):
 
 This command will list all the **Restricted** Badges that you have access to.
 
-Usage example: `;Blackwake Alternion ListBadges`
+Usage example: `;Alternion ListBadges`, `;Alternion ListBadges public`
 
 Result:
 
 ![Oliverbot ListBadges](Images/OliverbotIntegration/listbadges.PNG)
+![Oliverbot ListBadges](Images/OliverbotIntegration/listbadgespublic.PNG)
 
 ### ListSails
 
 This command will list all the **Restricted** Sails that you have access to.
 
-Usage example(s): `;Blackwake Alternion ListSails`
+Usage example(s): `;Alternion ListSails`, `;Alternion ListSails public`
 
 Result:
 
 ![Oliverbot ListSails](Images/OliverbotIntegration/listsails.PNG)
+![Oliverbot ListSails](Images/OliverbotIntegration/listsailspublic.PNG)
 
 ### ListMainSails
 
 This command will list all the **Restricted** Main Sails that you have access to.
 
-Usage example: `;Blackwake Alternion ListMainSails`
+Usage example: `;Alternion ListMainSails`, `;Alternion ListMainSails public`
 
 Result:
 
 ![Oliverbot ListMainSails](Images/OliverbotIntegration/listmainsails.PNG)
+![Oliverbot ListMainSails](Images/OliverbotIntegration/listmainsailpublics.PNG)
 
 ### ListWeapons
 
 This command will list all the **Restricted** Weapon skins that you have access to.
 
-Usage example: `;Blackwake Alternion ListWeapons`
+Usage example: `;Alternion ListWeapons`
 
 Result:
 
