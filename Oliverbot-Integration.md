@@ -104,7 +104,7 @@ Usage example: `;Alternion ListMainSails`, `;Alternion ListMainSails public`
 Result:
 
 ![Oliverbot ListMainSails](Images/OliverbotIntegration/listmainsails.PNG)
-![Oliverbot ListMainSails](Images/OliverbotIntegration/listmainsailpublics.PNG)
+![Oliverbot ListMainSails](Images/OliverbotIntegration/listmainsailspublic.PNG)
 
 ### ListWeapons
 
