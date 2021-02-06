@@ -9,6 +9,10 @@
    - [SO](#so)
    - [UC](#uc)
 
+[Other](#other)
+- [Notes](#notes)
+- [Contributors](#contributors)
+
 # Public
 
 - N/A
@@ -29,8 +33,8 @@
 
 | First Used | ID | Creator | Image |
 |:--:|:--:|:--:|:------:|
-| Buccaneer Bay Brawl 2 | `SEMainSkin` |  **TBD** | <img src="Images/MainSails/SEMainSkin.png" height="200" width="200"> |
-| Balancewake 3 | `SEMain` |  **TBD** | <img src="Images/MainSails/SEMain.png" height="200" width="200"> |
+| Buccaneer Bay Brawl 2 | `SEMainSkin` |  Archie | <img src="Images/MainSails/SEMainSkin.png" height="200" width="200"> |
+| Balancewake 3 | `SEMain` |  Archie + LOtter | <img src="Images/MainSails/SEMain.png" height="200" width="200"> |
 
 ### SO
 
@@ -43,3 +47,39 @@
 | First Used | ID | Creator | Image |
 |:--:|:--:|:--:|:------:|
 | Buccaneer Bay Brawl 2 | `PirateFrogMainSkin` |  **TBD** | <img src="Images/MainSails/PirateFrogMainSkin.png" height="200" width="200"> |
+
+# Other
+
+## Notes
+
+Weapon names in **Bold** are subject to change with future updates
+
+## Contributors
+
+<details>
+	<summary>Archie</summary>
+
+  SEMainSkin, SEMain, csharpMainSkin
+
+</details>
+
+<details>
+	<summary>LOtter</summary>
+
+  SEMain
+
+</details>
+
+<details>
+	<summary>Spartan</summary>
+
+  spartanSails
+
+</details>
+
+<details>
+	<summary>Space Shark</summary>
+
+  spaceMainSkin
+
+</details>
