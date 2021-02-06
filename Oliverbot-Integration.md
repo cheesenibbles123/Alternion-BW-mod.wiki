@@ -14,6 +14,14 @@ Oliverbot has commands that let you update and view you current setup within the
       - [Main Sails](#listmainsails)
       - [Weapons](#listweapons)
 
+(Item Types](#item-types)
+   - [Ship](#ship)
+   - [Personal](#personal)
+      - [Primary](#primary-weapons)
+      - [Secondary](#secondary-weapons)
+      - [Melee](#melee)
+      - [Special](#special)
+
 # Registration
 
 To register your steam and discord accounts, simply contact me **Archie the inventor#4744** on discord with your steamID.
@@ -115,3 +123,52 @@ Usage example: `;Alternion ListWeapons`
 Result:
 
 ![Oliverbot ListWeapons](Images/OliverbotIntegration/listweapons.PNG)
+
+# Item Types
+
+## Ship
+
+- Sail `sail`
+- MainSail `mainsail`
+- Cannon `cannon`
+
+## Personal
+
+- Badge `badge`
+- GoldMask `goldmask`
+
+### Primary Weapons
+
+- Musket `musket`
+- Blunderbuss `blunderbuss`
+- Nockgun `nockgun`
+- Handmortar `handmortar`
+
+### Secondary Weapons
+
+- StandardPistol `pistol`
+- ShortPistol `shortpistol`
+- Duckfoot `duckfoot`
+- MatchlockRevolver `matchlock`
+- AnnelyRevolver `annely`
+
+### Melee
+
+- Axe `axe`
+- Rapier `rapier`
+- Dagger `dagger`
+- Bottle `bottle`
+- Cutlass `cutlass`
+- Pike `pike`
+
+### Special
+
+- Tomahawk `tomahawk`
+- Spyglass `spyglass`
+- Grenade `grenade`
+- Rum `healitem`
+- TeaCup `teacup`
+   - TeaWater `teawater`
+- Bucket `bucket`
+- Hammer `hammer`
+- Atlas `atlas`
