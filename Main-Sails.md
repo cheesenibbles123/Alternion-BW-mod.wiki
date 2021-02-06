@@ -23,7 +23,7 @@
 
 | Name | ID | Creator | Image |
 |:--:|:--:|:--:|:------:|
-| C # | `csharpMainSkin` | Archie | <img src="Images/MainSails/csharpSkin.png" height="200" width="200"> |
+| C # | `cSharpMainSkin` | Archie | <img src="Images/MainSails/csharpSkin.png" height="200" width="200"> |
 | Space | `spaceMainSkin` | Space Shark | <img src="Images/MainSails/spaceMainSkin.png" height="200" width="200"> |
 | Spartans | `spartanSails` | Spartan | <img src="Images/MainSails/spartanSails.png" height="200" width="200"> |
 
