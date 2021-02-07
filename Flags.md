@@ -20,6 +20,7 @@
 | Portugal | `por` | <img src="Images/Flags/por.png" height="128" width="256"> |
 | Spain | `spr` | <img src="Images/Flags/spr.png" height="128" width="256"> |
 | Sweden | `swe` | <img src="Images/Flags/swe.png" height="128" width="256"> |
+| United States | `usa` | <img src="Images/Flags/usa.png" height="128" width="256"> |
 
 # Restricted
 
