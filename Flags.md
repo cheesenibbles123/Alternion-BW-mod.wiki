@@ -1,11 +1,13 @@
 ## Contents
 
 [Public](#public)
-  - [Country (Historical)](#country-historical)
-  - [Country (Current)](#country-current)
+   - [Country (Historical)](#country-historical)
+   - [Country (Current)](#country-current)
 
 [Restricted](#restricted)
-
+   - [Teams](#teams)
+       - [GT](#gt)
+       - [SE](#se)
 # Public
 
 ## Country Historical
@@ -31,8 +33,16 @@
 
 # Restricted
 
-## GT
+## Teams
+
+### GT
 
 | ID | Image |
 |:--:|:------:|
 | `gt` | <img src="Images/Flags/gt.png" height="128" width="256"> |
+
+### SE
+
+| ID | Image |
+|:--:|:------:|
+| `se` | <img src="Images/Flags/se.png" height="128" width="256"> |
