@@ -6,6 +6,7 @@ Oliverbot has commands that let you update and view you current setup within the
 
 [Commands](#commands)
    - [Help](#help)
+   - [Whats My ID?](#whatsmyid)
    - [Overview](#overview)
    - [Assign](#assign)
    - [List](#list)
@@ -44,6 +45,16 @@ Result(s):
 ![Oliverbot Help](Images/OliverbotIntegration/help.PNG)
 
 ![Oliverbot Help 2](Images/OliverbotIntegration/helplistbadges.PNG)
+
+## WhatsMyID
+
+This command will tell you what your alternion ID is.
+
+Usage example: `;Alternion WhatsMyID`
+
+Result:
+
+![Whats My ID?](Images/OliverbotIntegration/whatsmyid.png)
 
 ## Overview
 
