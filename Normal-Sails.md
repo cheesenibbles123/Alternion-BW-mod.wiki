@@ -23,6 +23,7 @@
 | Name | ID | Creator | Image |
 |:--:|:--:|:--:|:------:|
 | Templar | `templar` | Archie | <img src="Images/NormalSails/templar.png" height="200" width="200"> |
+| Viking | `viking` | Archie | <img src="Images/NormalSails/viking.png" height="200" width="200"> |
 
 # Restricted
 
