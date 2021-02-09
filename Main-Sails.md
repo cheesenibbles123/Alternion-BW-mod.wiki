@@ -1,6 +1,8 @@
 ## Contents
 
 [Public](#public)
+- [Single Colours](#single-colours)
+- [Patterns](#patterns)
 
 [Restricted](#restricted)
 - [Independants](#independants)
@@ -15,7 +17,18 @@
 
 # Public
 
-- N/A
+## Single Colours
+
+| Name | ID | Creator | Image |
+|:--:|:--:|:--:|:------:|
+| Blue | `blue` | Archie | <img src="Images/NormalSails/blue.png" height="200" width="200"> |
+
+## Patterns
+
+| Name | ID | Creator | Image |
+|:--:|:--:|:--:|:------:|
+| Templar | `templar` | Archie | <img src="Images/NormalSails/templar.png" height="200" width="200"> |
+| Viking | `viking` | Archie | <img src="Images/NormalSails/viking.png" height="200" width="200"> |
 
 # Restricted
 
