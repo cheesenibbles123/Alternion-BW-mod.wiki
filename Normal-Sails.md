@@ -17,6 +17,7 @@
 | Name | ID | Creator | Image |
 |:--:|:--:|:--:|:------:|
 | Blue | `blue` | Archie | <img src="Images/NormalSails/blue.png" height="200" width="200"> |
+| Grey | `grey` | Archie | <img src="Images/NormalSails/grey.png" height="200" width="200"> |
 
 ## Patterns
 
