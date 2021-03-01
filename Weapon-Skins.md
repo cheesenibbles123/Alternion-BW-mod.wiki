@@ -67,7 +67,7 @@ These are rendered images, and not real ingame ones, ingame things are generally
 
 | Weapon | ID | Front | Rear |
 |:---:|:---:|:---:|:-------:|
-| **Axe + Rapier** | `axe_blue` | <img src="Images/WeaponSkins/axe_invert_front.png" height="135" width="240"> | <img src="Images/WeaponSkins/axe_invert_rear.png" height="135" width="240"> |
+| **Axe + Rapier** | `axe_inverted` | <img src="Images/WeaponSkins/axe_invert_front.png" height="135" width="240"> | <img src="Images/WeaponSkins/axe_invert_rear.png" height="135" width="240"> |
 | Blunderbuss | `blunderbuss_inverted` | <img src="Images/WeaponSkins/blunderbuss_inverted_front.png" height="135" width="240"> | <img src="Images/WeaponSkins/blunderbuss_inverted_rear.png" height="135" width="240"> |
 | Musket | `musket_inverted` | <img src="Images/WeaponSkins/musket_invert_front.png" height="135" width="240"> | <img src="Images/WeaponSkins/musket_invert_rear.png" height="135" width="240"> |
 | Nockgun | `nockgun_blue` | <img src="Images/WeaponSkins/nockgun_invert_front.png" height="135" width="240"> | <img src="Images/WeaponSkins/nockgun_invert_rear.png" height="135" width="240"> |
