@@ -49,6 +49,7 @@
 |:--:|:--:|:--:|:------:|
 | Buccaneer Bay Brawl 2 | `SEMainSkin` |  Archie | <img src="Images/MainSails/SEMainSkin.png" height="200" width="200"> |
 | Balancewake 3 | `SEMain` |  Archie + LOtter | <img src="Images/MainSails/SEMain.png" height="200" width="200"> |
+| **TBD** | `SEMain2` |  LOtter | <img src="Images/MainSails/SEMain2.png" height="200" width="200"> |
 
 ### SO
 

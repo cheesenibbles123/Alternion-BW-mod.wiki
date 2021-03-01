@@ -42,6 +42,7 @@
 | First Used | ID | Creator | Image |
 |:--:|:--:|:--:|:------:|
 | BalanceWake 3 | `SESec` | LOtter | <img src="Images/NormalSails/SESec.png" height="200" width="200"> |
+| **TBD** | `SESec2` | LOtter | <img src="Images/NormalSails/SESec2.png" height="200" width="200"> |
 
 ### UC
 
