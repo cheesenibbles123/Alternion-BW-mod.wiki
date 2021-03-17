@@ -21,15 +21,15 @@
 
 | Name | ID | Creator | Image |
 |:--:|:--:|:--:|:------:|
-| Blue | `blue` | Archie | <img src="Images/NormalSails/blue.png" height="200" width="200"> |
+| Blue | `blueMain` | Archie | <img src="Images/NormalSails/blue.png" height="200" width="200"> |
 | Grey | `greyMain` | Archie | <img src="Images/NormalSails/grey.png" height="200" width="200"> |
 
 ## Patterns
 
 | Name | ID | Creator | Image |
 |:--:|:--:|:--:|:------:|
-| Templar | `templar` | Archie | <img src="Images/NormalSails/templar.png" height="200" width="200"> |
-| Viking | `viking` | Archie | <img src="Images/NormalSails/viking.png" height="200" width="200"> |
+| Templar | `templarMain` | Archie | <img src="Images/NormalSails/templar.png" height="200" width="200"> |
+| Viking | `vikingMain` | Archie | <img src="Images/NormalSails/viking.png" height="200" width="200"> |
 
 # Restricted
 
