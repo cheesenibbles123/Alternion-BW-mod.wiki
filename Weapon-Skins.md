@@ -98,8 +98,8 @@ These are rendered images, and not real ingame ones, ingame things are generally
 | Duckfoot | `duckfoot_royal` | <img src="Images/WeaponSkins/duckfoot_royal_front.png" height="135" width="240"> | <img src="Images/WeaponSkins/duckfoot_royal_rear.png" height="135" width="240"> |
 | Grenade | `grenade_royal` | N/A | N/A |
 | Musket | `musket_royal` | <img src="Images/WeaponSkins/musket_royal_front.png" height="135" width="240"> | <img src="Images/WeaponSkins/musket_royal_rear.png" height="135" width="240"> |
-| Nockgun | `musket_royal` | <img src="Images/WeaponSkins/nockgun_royal_front.png" height="135" width="240"> | <img src="Images/WeaponSkins/nockgun_royal_rear.png" height="135" width="240"> |
-| Pike | `musket_royal` | <img src="Images/WeaponSkins/pike_royal_front.png" height="135" width="240"> | <img src="Images/WeaponSkins/pike_royal_rear.png" height="135" width="240"> |
+| Nockgun | `nockgun_royal` | <img src="Images/WeaponSkins/nockgun_royal_front.png" height="135" width="240"> | <img src="Images/WeaponSkins/nockgun_royal_rear.png" height="135" width="240"> |
+| Pike | `pike_royal` | <img src="Images/WeaponSkins/pike_royal_front.png" height="135" width="240"> | <img src="Images/WeaponSkins/pike_royal_rear.png" height="135" width="240"> |
 | Rapier | `rapier_royal` | N/A | N/A |
 
 # Restricted
