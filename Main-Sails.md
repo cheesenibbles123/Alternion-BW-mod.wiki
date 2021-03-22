@@ -16,7 +16,6 @@
 
 [Other](#other)
 - [Notes](#notes)
-- [Contributors](#contributors)
 
 # Public
 
