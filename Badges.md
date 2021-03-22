@@ -48,6 +48,7 @@
 | Name | ID | Badge | First Used |
 |:---:|:---:|:----:|:-------:|
 | Starting AF badge | `AF` | <img src="Images/Badges/AF.png"> | Balancewake 3 |
+| Second AF badge | `AF2` | <img src="Images/Badges/AF2.png"> | Tournamentwake 6 |
 
 ### Candelight Cove
    
@@ -60,6 +61,7 @@
 | Name | ID | Badge | First Used |
 |:---:|:---:|:----:|:-------:|
 | Starting GT badge | `GT` | <img src="Images/Badges/GT.png"> | Buccaneer Bay Brawl 2 |
+| Second GT badge | `GT2` | <img src="Images/Badges/GT2.png"> | Tournamentwake 6 |
 
 ### Rub My Duckies
 
