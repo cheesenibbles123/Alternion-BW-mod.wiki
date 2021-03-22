@@ -20,6 +20,7 @@
 | Italy | `ita` | <img src="Images/Flags/ita.png" height="128" width="256"> |
 | Netherlands | `pv` | <img src="Images/Flags/pv.png" height="128" width="256"> |
 | Ottoman | `ott` | <img src="Images/Flags/ott.png" height="128" width="256"> |
+| Poland | `polli` | <img src="Images/Flags/polli.png" height="128" width="256"> |
 | Portugal | `por` | <img src="Images/Flags/por.png" height="128" width="256"> |
 | Spain | `spr` | <img src="Images/Flags/spr.png" height="128" width="256"> |
 | Sweden | `swe` | <img src="Images/Flags/swe.png" height="128" width="256"> |
@@ -31,6 +32,7 @@
 |:--:|:--:|:------:|
 | Canada | `can` | <img src="Images/Flags/can.png" height="128" width="256"> |
 | Germany | `ger` | <img src="Images/Flags/ger.png" height="128" width="256"> |
+| Poland | `pol` | <img src="Images/Flags/pol.png" height="128" width="256"> |
 
 
 # Restricted
