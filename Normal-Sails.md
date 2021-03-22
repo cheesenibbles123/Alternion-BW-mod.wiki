@@ -28,6 +28,12 @@
 | Templar | `templar` | Archie | <img src="Images/NormalSails/templar.png" height="200" width="200"> |
 | Viking | `viking` | Archie | <img src="Images/NormalSails/viking.png" height="200" width="200"> |
 
+## Designs
+
+| Name | ID | Creator | Image |
+|:--:|:--:|:--:|:------:|
+| Sea Lion | `seaLionSec` | Nurax | <img src="Images/NormalSails/seaLionSec.png" height="200" width="200"> |
+
 # Restricted
 
 ## Independant
