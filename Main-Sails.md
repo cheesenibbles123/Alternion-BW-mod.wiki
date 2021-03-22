@@ -26,6 +26,7 @@
 | Blue | `blueMain` | Archie | <img src="Images/NormalSails/blue.png" height="200" width="200"> |
 | Grey | `greyMain` | Archie | <img src="Images/NormalSails/grey.png" height="200" width="200"> |
 | Red | `redMain` | Spartan | <img src="Images/NormalSails/red.png" height="200" width="200"> |
+| Yellow | `yellowMain` | Archie | <img src="Images/NormalSails/yellow.png" height="200" width="200"> |
 
 ## Patterns
 
