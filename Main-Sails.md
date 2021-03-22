@@ -3,6 +3,7 @@
 [Public](#public)
 - [Single Colours](#single-colours)
 - [Patterns](#patterns)
+- [Designs](#designs)
 
 [Restricted](#restricted)
 - [Independants](#independants)
@@ -23,6 +24,7 @@
 |:--:|:--:|:--:|:------:|
 | Blue | `blueMain` | Archie | <img src="Images/NormalSails/blue.png" height="200" width="200"> |
 | Grey | `greyMain` | Archie | <img src="Images/NormalSails/grey.png" height="200" width="200"> |
+| Red | `redMain` | Spartan | <img src="Images/NormalSails/redMain.png" height="200" width="200"> |
 
 ## Patterns
 
@@ -30,6 +32,12 @@
 |:--:|:--:|:--:|:------:|
 | Templar | `templarMain` | Archie | <img src="Images/NormalSails/templar.png" height="200" width="200"> |
 | Viking | `vikingMain` | Archie | <img src="Images/NormalSails/viking.png" height="200" width="200"> |
+
+## Designs
+
+| Name | ID | Creator | Image |
+|:--:|:--:|:--:|:------:|
+| Sea Lion | `seaLionMain` | Nurax | <img src="Images/NormalSails/seaLionMain.png" height="200" width="200"> |
 
 # Restricted
 
@@ -43,13 +51,19 @@
 
 ## Teams
 
+### CC
+
+| First Used | ID | Creator | Image |
+|:--:|:--:|:--:|:------:|
+| Tournamentwake 6 | `CCMain` |  Archie + GRektK | <img src="Images/MainSails/CCMain.png" height="200" width="200"> |
+
 ### SE
 
 | First Used | ID | Creator | Image |
 |:--:|:--:|:--:|:------:|
 | Buccaneer Bay Brawl 2 | `SEMainSkin` |  Archie | <img src="Images/MainSails/SEMainSkin.png" height="200" width="200"> |
 | Balancewake 3 | `SEMain` |  Archie + LOtter | <img src="Images/MainSails/SEMain.png" height="200" width="200"> |
-| **TBD** | `SEMain2` |  LOtter | <img src="Images/MainSails/SEMain2.png" height="200" width="200"> |
+| Tournamentwake 6 | `SEMain2` |  LOtter | <img src="Images/MainSails/SEMain2.png" height="200" width="200"> |
 
 ### SO
 
@@ -68,33 +82,3 @@
 ## Notes
 
 Creator names in **Bold** are subject to change with future updates
-
-## Contributors
-
-<details>
-	<summary>Archie</summary>
-
-  SEMainSkin, SEMain, csharpMainSkin
-
-</details>
-
-<details>
-	<summary>LOtter</summary>
-
-  SEMain
-
-</details>
-
-<details>
-	<summary>Spartan</summary>
-
-  spartanSails
-
-</details>
-
-<details>
-	<summary>Space Shark</summary>
-
-  spaceMainSkin
-
-</details>
