@@ -8,6 +8,7 @@
 [Restricted](#restricted)
 - [Independants](#independants)
 - [Teams](#teams)
+   - [CC](#cc)
    - [SE](#se)
    - [SO](#so)
    - [UC](#uc)
