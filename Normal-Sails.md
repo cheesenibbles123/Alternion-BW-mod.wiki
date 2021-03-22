@@ -3,6 +3,7 @@
 [Public](#public)
 - [Single Colours](#single-colours)
 - [Patterns](#patterns)
+- [Designs](#designs)
 
 [Restricted](#restricted)
 - [Independants](#independants)
