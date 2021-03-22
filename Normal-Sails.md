@@ -8,6 +8,7 @@
 [Restricted](#restricted)
 - [Independants](#independants)
 - [Teams](#teams)
+   - [AF](#af)
    - [SE](#se)
    - [UC](#uc)
 
@@ -45,6 +46,12 @@
 | Space | `spaceSkin` | Space Shark | <img src="Images/NormalSails/spaceSkin.png" height="200" width="200"> |
 
 ## Teams
+
+### AF
+
+| First Used | ID | Creator | Image |
+|:--:|:--:|:--:|:------:|
+| Tournamentwake 6 | `AFMain` |  DoubleJayPotato | <img src="Images/NormalSail/AFMain.png" height="200" width="200"> |
 
 ### SE
 

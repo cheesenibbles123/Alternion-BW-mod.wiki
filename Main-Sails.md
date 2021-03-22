@@ -8,6 +8,7 @@
 [Restricted](#restricted)
 - [Independants](#independants)
 - [Teams](#teams)
+   - [AF](#af)
    - [CC](#cc)
    - [SE](#se)
    - [SO](#so)
@@ -52,6 +53,12 @@
 | Spartans | `spartanSails` | Spartan | <img src="Images/MainSails/spartanSails.png" height="200" width="200"> |
 
 ## Teams
+
+### AF
+
+| First Used | ID | Creator | Image |
+|:--:|:--:|:--:|:------:|
+| Tournamentwake 6 | `AFMain` |  DoubleJayPotato | <img src="Images/NormalSail/AFMain.png" height="200" width="200"> |
 
 ### CC
 
