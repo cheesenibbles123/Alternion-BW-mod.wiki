@@ -51,7 +51,7 @@
 
 | First Used | ID | Creator | Image |
 |:--:|:--:|:--:|:------:|
-| Tournamentwake 6 | `AF` |  DoubleJayPotato | <img src="Images/NormalSail/AF.png" height="200" width="200"> |
+| Tournamentwake 6 | `AF` |  DoubleJayPotato | <img src="Images/NormalSails/AF.png" height="200" width="200"> |
 
 ### SE
 
