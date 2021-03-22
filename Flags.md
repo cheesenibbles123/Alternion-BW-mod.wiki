@@ -6,6 +6,8 @@
 
 [Restricted](#restricted)
    - [Teams](#teams)
+       - [AF](#af)
+       - [CC](#cc)
        - [GT](#gt)
        - [SE](#se)
 # Public
