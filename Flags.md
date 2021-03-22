@@ -35,6 +35,18 @@
 
 ## Teams
 
+### AF
+
+| ID | Image |
+|:--:|:------:|
+| `AF` | <img src="Images/Flags/AF.png" height="128" width="256"> |
+
+### CC
+
+| ID | Image |
+|:--:|:------:|
+| `cc` | <img src="Images/Flags/cc.png" height="128" width="256"> |
+
 ### GT
 
 | ID | Image |
