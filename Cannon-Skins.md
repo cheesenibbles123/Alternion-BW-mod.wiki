@@ -7,7 +7,7 @@
 # Public
 
 | Name | ID | Creator | Image |
-|:--:|:--:|:--:|:------:|:------:|
+|:--:|:--:|:--:|:------:|
 | Gold Cannons | `gold_bracing` | Archie | <img src="Images/Cannons/gold_bracing.png" height="135" width="240"> |
 | Diamond Cannons | `diamond_bracing` | Archie | <img src="Images/Cannons/diamond_bracing.png" height="135" width="240"> |
 | Brass Cannons | `brass` | Archie | <img src="Images/Cannons/brass.png" height="135" width="240"> |
