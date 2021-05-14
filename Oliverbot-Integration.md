@@ -74,21 +74,14 @@ Usage example(s): `;Alternion Assign Badge Ice`, `;Alternion Assign Sail csharpS
 
 Result(s):
 
-***Original Overview for reference***
-
-![Oliverbot Overview](Images/OliverbotIntegration/overview.PNG)
-
-***Commands being used***
-
 ![Oliverbot Badge Assign](Images/OliverbotIntegration/assignice.PNG)
 ![Oliverbot Sail Assign](Images/OliverbotIntegration/assignsail.PNG)
 ![Oliverbot Main Sail Assign](Images/OliverbotIntegration/assignmainsail.PNG)
+![Oliverbot navy flag Assign](Images/OliverbotIntegration/assignNavyFlag.PNG)
+![Oliverbot pirate flag Assign](Images/OliverbotIntegration/assignPirateFlag.PNG)
+![Oliverbot Main Sail Assign](Images/OliverbotIntegration/assignSwivel.PNG)
 ![Oliverbot Musket Assign](Images/OliverbotIntegration/assignmusket.PNG)
 ![Oliverbot Duckfoot Assign](Images/OliverbotIntegration/assignduckfoot.PNG)
-
-***New Overview for reference***
-
-![Oliverbot Overview 2](Images/OliverbotIntegration/overview2.PNG)
 
 ## List
 
@@ -142,6 +135,9 @@ Result:
 - Sail `sail`
 - MainSail `mainsail`
 - Cannon `cannon`
+- Navy Flag `navyflag`
+- Pirate Flag `pirateflag`
+- Swivel `swivel`
 
 ## Personal
 
