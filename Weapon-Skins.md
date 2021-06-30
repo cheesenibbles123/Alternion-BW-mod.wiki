@@ -34,7 +34,7 @@ These are rendered images, and not real ingame ones, ingame things are generally
 | Matchlock Revolver | `matchlock_blue` | <img src="Images/WeaponSkins/matchlock_blue_front.png" height="135" width="240"> | <img src="Images/WeaponSkins/matchlock_blue_rear.png" height="135" width="240"> |
 | Musket | `musket_blue` | <img src="Images/WeaponSkins/musket_blue_front.png" height="135" width="240"> | <img src="Images/WeaponSkins/musket_blue_rear.png" height="135" width="240"> |
 | Nockgun | `nockgun_blue` | <img src="Images/WeaponSkins/nockgun_blue_front.png" height="135" width="240"> | <img src="Images/WeaponSkins/nockgun_blue_rear.png" height="135" width="240"> |
-| Pike | `matchlock_blue` | <img src="Images/WeaponSkins/pike_blue_front.png" height="135" width="240"> | <img src="Images/WeaponSkins/pike_blue_rear.png" height="135" width="240"> |
+| Pike | `pike_blue` | <img src="Images/WeaponSkins/pike_blue_front.png" height="135" width="240"> | <img src="Images/WeaponSkins/pike_blue_rear.png" height="135" width="240"> |
 | Tomahawk | `tomohawk_blue` | <img src="Images/WeaponSkins/tomohawk_blue_front.png" height="135" width="240"> | <img src="Images/WeaponSkins/tomohawk_blue_rear.png" height="135" width="240"> |
 
 ## Christmas
