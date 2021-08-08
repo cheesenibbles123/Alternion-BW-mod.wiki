@@ -41,6 +41,7 @@
 |:--:|:--:|:--:|:------:|
 | Sea Lion | `seaLionMain` | Nurax | <img src="Images/MainSails/seaLionMain.png" height="200" width="200"> |
 | Aged | `agedMain` | Archie | <img src="Images/NormalSails/aged.png" height="200" width="200"> |
+| Inverted | `inverted` | Registrator | <img src="Images/NormalSails/inverted.png" height="200" width="200"> |
 
 # Restricted
 
