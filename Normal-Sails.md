@@ -22,6 +22,7 @@
 | Grey | `grey` | Archie | <img src="Images/NormalSails/grey.png" height="200" width="200"> |
 | Red | `red` | Spartan | <img src="Images/NormalSails/red.png" height="200" width="200"> |
 | Yellow | `yellow` | Archie | <img src="Images/NormalSails/yellow.png" height="200" width="200"> |
+| Black | `black` | Spartan | <img src="Images/NormalSails/black.png" height="200" width="200"> |
 
 ## Patterns
 
@@ -56,6 +57,12 @@
 | First Used | ID | Creator | Image |
 |:--:|:--:|:--:|:------:|
 | Tournamentwake 6 | `AF` |  DoubleJayPotato | <img src="Images/NormalSails/AF.png" height="200" width="200"> |
+
+### GT
+
+| First Used | ID | Creator | Image |
+|:--:|:--:|:--:|:------:|
+| **N/A** | `redGT` |  Spartan | <img src="Images/NormalSails/redGT.png" height="200" width="200"> |
 
 ### SE
 

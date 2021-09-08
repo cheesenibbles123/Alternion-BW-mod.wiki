@@ -76,6 +76,7 @@
 | First Used | ID | Creator | Image |
 |:--:|:--:|:--:|:------:|
 | **N/A** | `greatLigushka` | Spartan | <img src="Images/MainSails/greatLigushka.png" height="200" width="200"> |
+| **N/A** | `redGTMain` | Spartan | <img src="Images/MainSails/redGTMain.png" height="200" width="200"> |
 
 ### SE
 
