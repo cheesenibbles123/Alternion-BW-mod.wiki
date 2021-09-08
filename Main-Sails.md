@@ -40,12 +40,12 @@
 
 | Name | ID | Creator | Image |
 |:--:|:--:|:--:|:------:|
-| Sea Lion | `seaLionMain` | Nurax | <img src="Images/MainSails/seaLionMain.png" height="200" width="200"> |
 | Aged | `agedMain` | Archie | <img src="Images/NormalSails/aged.png" height="200" width="200"> |
-| Inverted | `inverted` | Registrator | <img src="Images/NormalSails/inverted.png" height="200" width="200"> |
-| Spartans | `spartanSails` | Spartan | <img src="Images/MainSails/spartanSails.png" height="200" width="200"> |
 | Fleurdelis | `fleurdelisMain` |  Registrator | <img src="Images/MainSails/fleurdelisMain.png" height="200" width="200"> |
 | Golden skull | `goldSkullMain` |  Registrator | <img src="Images/MainSails/goldSkullMain.png" height="200" width="200"> |
+| Inverted | `inverted` | Registrator | <img src="Images/NormalSails/inverted.png" height="200" width="200"> |
+| Sea Lion | `seaLionMain` | Nurax | <img src="Images/MainSails/seaLionMain.png" height="200" width="200"> |
+| Spartans | `spartanSails` | Spartan | <img src="Images/MainSails/spartanSails.png" height="200" width="200"> |
 
 # Restricted
 
@@ -54,8 +54,8 @@
 | Name | ID | Creator | Image |
 |:--:|:--:|:--:|:------:|
 | C # | `cSharpMainSkin` | Archie | <img src="Images/MainSails/csharpSkin.png" height="200" width="200"> |
-| Space | `spaceMainSkin` | Space Shark | <img src="Images/MainSails/spaceMainSkin.png" height="200" width="200"> |
 | Halo Spartan | `haloSpartanMain` | Spartan | <img src="Images/MainSails/haloSpartanMain.png" height="200" width="200"> |
+| Space | `spaceMainSkin` | Space Shark | <img src="Images/MainSails/spaceMainSkin.png" height="200" width="200"> |
 
 ## Teams
 

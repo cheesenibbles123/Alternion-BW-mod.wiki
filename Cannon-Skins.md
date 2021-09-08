@@ -13,9 +13,9 @@
 | Brass Cannons | `brass` | Archie | <img src="Images/Cannons/brass.png" height="135" width="240"> |
 | Diamond Braced Cannons | `diamond_bracing` | Archie | <img src="Images/Cannons/diamond_bracing.png" height="135" width="240"> |
 | Gold Braced Cannons | `gold_bracing` | Archie | <img src="Images/Cannons/gold_bracing.png" height="135" width="240"> |
-| Red Cannons | `red` | Registrator | <img src="Images/Cannons/red.png" height="135" width="240"> |
 | Gold Cannons | `gold` | Registrator |  **N/A** |
 | Inverted Cannons | `inverted` | Registrator |  **N/A** |
+| Red Cannons | `red` | Registrator | <img src="Images/Cannons/red.png" height="135" width="240"> |
 
 # Restricted
 

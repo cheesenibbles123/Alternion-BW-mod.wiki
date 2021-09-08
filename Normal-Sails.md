@@ -18,11 +18,11 @@
 
 | Name | ID | Creator | Image |
 |:--:|:--:|:--:|:------:|
+| Black | `black` | Spartan | <img src="Images/NormalSails/black.png" height="200" width="200"> |
 | Blue | `blue` | Archie | <img src="Images/NormalSails/blue.png" height="200" width="200"> |
 | Grey | `grey` | Archie | <img src="Images/NormalSails/grey.png" height="200" width="200"> |
 | Red | `red` | Spartan | <img src="Images/NormalSails/red.png" height="200" width="200"> |
 | Yellow | `yellow` | Archie | <img src="Images/NormalSails/yellow.png" height="200" width="200"> |
-| Black | `black` | Spartan | <img src="Images/NormalSails/black.png" height="200" width="200"> |
 
 ## Patterns
 
@@ -35,11 +35,11 @@
 
 | Name | ID | Creator | Image |
 |:--:|:--:|:--:|:------:|
-| Sea Lion | `seaLionSec` | Nurax | <img src="Images/NormalSails/seaLionSec.png" height="200" width="200"> |
 | Aged | `aged` | Archie | <img src="Images/NormalSails/aged.png" height="200" width="200"> |
-| Inverted | `inverted` | Registrator | <img src="Images/NormalSails/inverted.png" height="200" width="200"> |
 | Fleurdelis | `fleurdelisSec` | Registrator | <img src="Images/NormalSails/fleurdelisSec.png" height="200" width="200"> |
 | Golden skull | `goldenSkullSec` | Registrator | <img src="Images/NormalSails/goldenSkullSec.png" height="200" width="200"> |
+| Inverted | `inverted` | Registrator | <img src="Images/NormalSails/inverted.png" height="200" width="200"> |
+| Sea Lion | `seaLionSec` | Nurax | <img src="Images/NormalSails/seaLionSec.png" height="200" width="200"> |
 
 # Restricted
 
