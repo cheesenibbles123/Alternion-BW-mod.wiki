@@ -42,6 +42,9 @@
 | Sea Lion | `seaLionMain` | Nurax | <img src="Images/MainSails/seaLionMain.png" height="200" width="200"> |
 | Aged | `agedMain` | Archie | <img src="Images/NormalSails/aged.png" height="200" width="200"> |
 | Inverted | `inverted` | Registrator | <img src="Images/NormalSails/inverted.png" height="200" width="200"> |
+| Spartans | `spartanSails` | Spartan | <img src="Images/MainSails/spartanSails.png" height="200" width="200"> |
+| Fleurdelis | `fleurdelisMain` |  Registrator | <img src="Images/MainSails/fleurdelisMain.png" height="200" width="200"> |
+| Golden skull | `goldSkullMain` |  Registrator | <img src="Images/MainSails/goldSkullMain.png" height="200" width="200"> |
 
 # Restricted
 
@@ -51,7 +54,7 @@
 |:--:|:--:|:--:|:------:|
 | C # | `cSharpMainSkin` | Archie | <img src="Images/MainSails/csharpSkin.png" height="200" width="200"> |
 | Space | `spaceMainSkin` | Space Shark | <img src="Images/MainSails/spaceMainSkin.png" height="200" width="200"> |
-| Spartans | `spartanSails` | Spartan | <img src="Images/MainSails/spartanSails.png" height="200" width="200"> |
+| Halo Spartan | `haloSpartanMain` | Spartan | <img src="Images/MainSails/haloSpartanMain.png" height="200" width="200"> |
 
 ## Teams
 
@@ -67,6 +70,12 @@
 |:--:|:--:|:--:|:------:|
 | Tournamentwake 6 | `CCMain` |  Archie + GRektK | <img src="Images/MainSails/CCMain.png" height="200" width="200"> |
 
+### GT
+
+| First Used | ID | Creator | Image |
+|:--:|:--:|:--:|:------:|
+| **N/A** | `greatLigushka` | Spartan | <img src="Images/MainSails/greatLigushka.png" height="200" width="200"> |
+
 ### SE
 
 | First Used | ID | Creator | Image |
@@ -74,6 +83,7 @@
 | Buccaneer Bay Brawl 2 | `SEMainSkin` |  Archie | <img src="Images/MainSails/SEMainSkin.png" height="200" width="200"> |
 | Balancewake 3 | `SEMain` |  Archie + LOtter | <img src="Images/MainSails/SEMain.png" height="200" width="200"> |
 | Tournamentwake 6 | `SEMain2` |  LOtter | <img src="Images/MainSails/SEMain2.png" height="200" width="200"> |
+| **N/A** | `SEMain3` |  Registrator | <img src="Images/MainSails/SEMain3.png" height="200" width="200"> |
 
 ### SO
 
