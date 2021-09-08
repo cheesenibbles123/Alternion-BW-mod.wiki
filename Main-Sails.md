@@ -24,6 +24,7 @@
 
 | Name | ID | Creator | Image |
 |:--:|:--:|:--:|:------:|
+| Black | `blackMain` | Spartan | <img src="Images/NormalSails/black.png" height="200" width="200"> |
 | Blue | `blueMain` | Archie | <img src="Images/NormalSails/blue.png" height="200" width="200"> |
 | Grey | `greyMain` | Archie | <img src="Images/NormalSails/grey.png" height="200" width="200"> |
 | Red | `redMain` | Spartan | <img src="Images/NormalSails/red.png" height="200" width="200"> |
