@@ -9,26 +9,23 @@ In there the default settings are as followed:
 
 - LogglingLevel => 0
 - Config Menu Hotkey => ]
-- Show Badges => True
-- Show Tournamentwake Badges => False
-- Show Golden Mask skins => True
-- Show Main Sail Skins => True
-- Show Secondary Sail Skins => True
-- Show Weapon Skins => True
-- Download Assets on Startup => True
+- Show Tournamentwake Badges => False (0)
+- Show Kickstarter Badges => True (1)
+- Show Flags => True (1)
+- Show Badges => True (1)
+- Show Golden Mask skins => True (1)
+- Show Main Sail Skins => True (1)
+- Show Secondary Sail Skins => True (1)
+- Show Weapon Skins => True (1)
+- Show Cannon Skins => True (1)
+- Show Swivel Skins => True (1)
+- Show Mortar Skins => True (1)
+- Download Assets on Startup => True (1)
+- Update During Runtime => False (0)
 
-Currently any changes made ingame **will not be saved** on closing the application.
+Any changes made ingame **will not be saved** on closing the application unless you hit the **save button**.
 
 # What do they do?
-
-### Show badges
-- This will toggle showing of custom badges on and off
-- Will come into effect on the moment of toggling
-
-Config file changes:
-
-- Enabled => `useBadges=1`
-- Disabled => `useBadges=0`
 
 ### Show Tournamentwake Badges
 - This will toggle showing of Tournamentwake badges over custom badges on or off (with badges disabled this option will have no effect)
@@ -38,6 +35,33 @@ Config file changes:
 
 - Enabled => `showTWBadges=1`
 - Disabled => `showTWBadges=0`
+
+### Show Kickstarter Badges
+- This will toggle showing of Kickstarter badges over custom badges on or off (with badges disabled this option will have no effect)
+- Will come into effect on the moment of toggling
+
+Config file changes:
+
+- Enabled => `showKSBadges=1`
+- Disabled => `showKSBadges=0`
+
+### Show Flags
+- This will toggle showing of custom Flags on and off
+- Will come into effect on ship respawning
+
+Config file changes:
+
+- Enabled => `useFlags=1`
+- Disabled => `useFlags=0`
+
+### Show badges
+- This will toggle showing of custom badges on and off
+- Will come into effect on the moment of toggling
+
+Config file changes:
+
+- Enabled => `useBadges=1`
+- Disabled => `useBadges=0`
 
 ### Show Golden Mask skins
 - This will toggle showing of custom golden mask skins on and off
@@ -84,6 +108,23 @@ Config file changes:
 - Enabled => `useCannonSkins=1`
 - Disabled => `useCannonSkins=0`
 
+### Show Swivel Skins
+- This will toggle showing of Swivel skins
+- Will come into effect on the moment of a ship spawning
+
+Config file changes:
+
+- Enabled => `useSwivelSkins=1`
+- Disabled => `useSwivelSkins=0`
+
+### Show Mortar Skins
+- This will toggle showing of Mortar skins
+- Will come into effect on the moment of a ship spawning
+
+Config file changes:
+
+- Enabled => `useMortarSkins=1`
+- Disabled => `useMortarSkins=0`
 
 ### LogglingLevel
 - By default this will have no effect, can be set to either 1 or 0, 1 just means you will see any left-over logging on top of any normal errors/ items that are meant to be logged
