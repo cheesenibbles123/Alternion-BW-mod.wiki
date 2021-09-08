@@ -10,6 +10,7 @@
 - [Teams](#teams)
    - [AF](#af)
    - [CC](#cc)
+   - [GT](#gt)
    - [SE](#se)
    - [SO](#so)
    - [UC](#uc)
