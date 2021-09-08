@@ -62,3 +62,5 @@
 | ID | Image |
 |:--:|:------:|
 | `se` | <img src="Images/Flags/se.png" height="128" width="256"> |
+| `se2` | <img src="Images/Flags/se2.png" height="128" width="256"> |
+| `se3` | <img src="Images/Flags/se3.png" height="128" width="256"> |

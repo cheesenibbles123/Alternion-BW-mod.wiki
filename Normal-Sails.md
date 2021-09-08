@@ -37,6 +37,8 @@
 | Sea Lion | `seaLionSec` | Nurax | <img src="Images/NormalSails/seaLionSec.png" height="200" width="200"> |
 | Aged | `aged` | Archie | <img src="Images/NormalSails/aged.png" height="200" width="200"> |
 | Inverted | `inverted` | Registrator | <img src="Images/NormalSails/inverted.png" height="200" width="200"> |
+| Fleurdelis | `fleurdelisSec` | Registrator | <img src="Images/NormalSails/fleurdelisSec.png" height="200" width="200"> |
+| Golden skull | `goldenSkullSec` | Registrator | <img src="Images/NormalSails/goldenSkullSec.png" height="200" width="200"> |
 
 # Restricted
 
@@ -61,6 +63,7 @@
 |:--:|:--:|:--:|:------:|
 | BalanceWake 3 | `SESec` | LOtter | <img src="Images/NormalSails/SESec.png" height="200" width="200"> |
 | Tournamentwake 6 | `SESec2` | LOtter | <img src="Images/NormalSails/SESec2.png" height="200" width="200"> |
+| **N/A** | `SESec3` | Registrator | <img src="Images/NormalSails/SESec3.png" height="200" width="200"> |
 
 ### UC
 
