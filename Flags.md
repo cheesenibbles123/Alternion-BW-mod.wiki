@@ -56,6 +56,7 @@
 | ID | Image |
 |:--:|:------:|
 | `gt` | <img src="Images/Flags/gt.png" height="128" width="256"> |
+| `gt2` | <img src="Images/Flags/gt2.png" height="128" width="256"> |
 
 ### SE
 
