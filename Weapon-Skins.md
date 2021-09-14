@@ -67,12 +67,12 @@ These are rendered images, and not real ingame ones, ingame things are generally
 
 | Weapon | ID | Image |
 |:---:|:---:|:---:|
-| Axe | `axe_inverted` | <img src="Images/WeaponSkins/axe_inverterd" height="135" width="240"> |
-| Blunderbuss | `blunderbuss_inverted` | <img src="Images/WeaponSkins/blunderbuss_inverted.png" height="135" width="240"> |
-| Musket | `musket_inverted` | <img src="Images/WeaponSkins/musket_inverted.png" height="135" width="240"> |
-| Nockgun | `nockgun_inverted` | <img src="Images/WeaponSkins/nockgun_inverted.png" height="135" width="240"> |
-| Rapier | `rapier_inverted` | <img src="Images/WeaponSkins/rapier_inverted.png" height="135" width="240"> |
-| Tea | `teaCup_inverted` | <img src="Images/WeaponSkins/tea_inverted.png" height="224" width="220"> |
+| Axe | `axe_inverted` | <img src="Images/WeaponSkins/axe_inverted.jpg" height="135" width="240"> |
+| Blunderbuss | `blunderbuss_inverted` | <img src="Images/WeaponSkins/blunderbuss_inverted.jpg" height="135" width="240"> |
+| Musket | `musket_inverted` | <img src="Images/WeaponSkins/musket_inverted.jpg" height="135" width="240"> |
+| Nockgun | `nockgun_inverted` | <img src="Images/WeaponSkins/nockgun_inverted.jpg" height="135" width="240"> |
+| Rapier | `rapier_inverted` | <img src="Images/WeaponSkins/rapier_inverted.jpg" height="135" width="240"> |
+| Tea | `teaCup_inverted` | <img src="Images/WeaponSkins/tea_inverted.jpg" height="224" width="220"> |
 | Spyglass | `spyglass_inverted` | N/A |
 
 ## Mosaic
