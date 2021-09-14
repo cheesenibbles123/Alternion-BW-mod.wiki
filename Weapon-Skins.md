@@ -77,8 +77,8 @@ These are rendered images, and not real ingame ones, ingame things are generally
 
 ## Mosaic
 
-| Weapon | ID | Front | Rear |
-|:---:|:---:|:---:|:-------:|
+| Weapon | ID | Image |
+|:---:|:---:|:---:|
 | Axe | `axe_mosaic` |  <img src="Images/WeaponSkins/axe_mosaic.jpg" height="135" width="240"> |
 | Blunderbuss | `blunderbuss_mosaic` | <img src="Images/WeaponSkins/blunderbuss_mosaic.jpg" height="135" width="240"> |
 | Hand Mortar | `handmortar_mosaic` | <img src="Images/WeaponSkins/hm_mosaic.jpg" height="135" width="240"> |
@@ -91,8 +91,8 @@ These are rendered images, and not real ingame ones, ingame things are generally
 
 ## Royal
 
-| Weapon | ID | Front | Rear |
-|:---:|:---:|:---:|:-------:|
+| Weapon | ID | Image |
+|:---:|:---:|:---:|
 | Annely Revolver | `annelyRevolver_royal` | <img src="Images/WeaponSkins/annely_royal.jpg" height="135" width="240"> |
 | Axe | `axe_royal` | <img src="Images/WeaponSkins/axe_royal.jpg" height="135" width="240"> |
 | Dagger | `dagger_royal` | <img src="Images/WeaponSkins/dagger_royal.jpg" height="135" width="240"> |
