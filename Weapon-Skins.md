@@ -66,7 +66,7 @@ These are rendered images, and not real ingame ones, ingame things are generally
 ## Inverted
 
 | Weapon | ID | Image |
-|:---:|:---:|:---:|:-------:|
+|:---:|:---:|:---:|
 | Axe | `axe_inverted` | <img src="Images/WeaponSkins/axe_inverterd" height="135" width="240"> |
 | Blunderbuss | `blunderbuss_inverted` | <img src="Images/WeaponSkins/blunderbuss_inverted.png" height="135" width="240"> |
 | Musket | `musket_inverted` | <img src="Images/WeaponSkins/musket_inverted.png" height="135" width="240"> |
