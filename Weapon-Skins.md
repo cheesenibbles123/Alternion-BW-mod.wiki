@@ -57,11 +57,11 @@ These are rendered images, and not real ingame ones, ingame things are generally
 
 ## Diamond
 
-| Weapon | ID | Front | Rear |
-|:---:|:---:|:---:|:-------:|
-| Duckfoot | `duckfoot_diamond` | <img src="Images/WeaponSkins/duckfoot_diamond_front.png" height="135" width="240"> | <img src="Images/WeaponSkins/duckfoot_diamond_rear.png" height="135" width="240"> |
-| Musket | `musket_diamond` | <img src="Images/WeaponSkins/musket_diamond_front.png" height="135" width="240"> | <img src="Images/WeaponSkins/musket_diamond_rear.png" height="135" width="240"> |
-| Nockgun | `nockgun_diamond` | <img src="Images/WeaponSkins/nockgun_diamond_front.png" height="135" width="240"> | <img src="Images/WeaponSkins/nockgun_diamond_rear.png" height="135" width="240"> |
+| Weapon | ID | Image 
+|:---:|:---:|:---:|
+| Duckfoot | `duckfoot_diamond` | <img src="Images/WeaponSkins/duckfoot_diamond.jpg" height="135" width="240"> |
+| Musket | `musket_diamond` | <img src="Images/WeaponSkins/musket_diamond.jpg" height="135" width="240"> |
+| Nockgun | `nockgun_diamond` | <img src="Images/WeaponSkins/nockgun_diamond.jpg" height="135" width="240"> |
 
 ## Inverted
 
@@ -73,14 +73,14 @@ These are rendered images, and not real ingame ones, ingame things are generally
 | Nockgun | `nockgun_inverted` | <img src="Images/WeaponSkins/nockgun_inverted.jpg" height="135" width="240"> |
 | Rapier | `rapier_inverted` | <img src="Images/WeaponSkins/rapier_inverted.jpg" height="135" width="240"> |
 | Tea | `teaCup_inverted` | <img src="Images/WeaponSkins/tea_inverted.png" height="224" width="220"> |
-| Spyglass | `spyglass_inverted` | N/A |
+| Spyglass | `spyglass_inverted` | <img src="Images/WeaponSkins/spyglass_inverted.jpg" height="224" width="220"> |
 
 ## Mosaic
 
 | Weapon | ID | Front | Rear |
 |:---:|:---:|:---:|:-------:|
 | Axe | `axe_mosaic` |  <img src="Images/WeaponSkins/axe_mosaic_front.png" height="135" width="240"> | <img src="Images/WeaponSkins/axe_mosaic_rear.png" height="135" width="240"> |
-| Blunderbuss | `blunderbuss_mosaic` | <img src="Images/WeaponSkins/blunderbuss_mosaic_front.png" height="135" width="240"> | <img src="Images/WeaponSkins/blunderbuss_mosaic_rear.png" height="135" width="240"> |
+| Blunderbuss | `blunderbuss_mosaic` | <img src="Images/WeaponSkins/blunderbuss_mosaic.jpg" height="135" width="240"> | N/A |
 | Hand Mortar | `handmortar_mosaic` | <img src="Images/WeaponSkins/hm_mosaic_front.png" height="135" width="240"> | <img src="Images/WeaponSkins/hm_mosaic_rear.png" height="135" width="240"> |
 
 ## Red
@@ -93,15 +93,15 @@ These are rendered images, and not real ingame ones, ingame things are generally
 
 | Weapon | ID | Front | Rear |
 |:---:|:---:|:---:|:-------:|
-| Annely Revolver | `annelyRevolver_royal` | <img src="Images/WeaponSkins/annely_royal_front.png" height="135" width="240"> | <img src="Images/WeaponSkins/annely_royal_rear.png" height="135" width="240"> |
+| Annely Revolver | `annelyRevolver_royal` | <img src="Images/WeaponSkins/annely_royal.jpg" height="135" width="240"> | N/A |
 | **Axe + Rapier** | `axe_royal` | <img src="Images/WeaponSkins/axe_royal_front.png" height="135" width="240"> | <img src="Images/WeaponSkins/axe_royal_rear.png" height="135" width="240"> |
-| Dagger | `dagger_royal` | N/A | N/A |
+| Dagger | `dagger_royal` | <img src="Images/WeaponSkins/dagger_royal.jpg" height="135" width="240"> | N/A |
 | Duckfoot | `duckfoot_royal` | <img src="Images/WeaponSkins/duckfoot_royal_front.png" height="135" width="240"> | <img src="Images/WeaponSkins/duckfoot_royal_rear.png" height="135" width="240"> |
-| Grenade | `grenade_royal` | N/A | N/A |
+| Grenade | `grenade_royal` | <img src="Images/WeaponSkins/grenade_royal.jpg" height="135" width="240"> | N/A |
 | Musket | `musket_royal` | <img src="Images/WeaponSkins/musket_royal_front.png" height="135" width="240"> | <img src="Images/WeaponSkins/musket_royal_rear.png" height="135" width="240"> |
 | Nockgun | `nockgun_royal` | <img src="Images/WeaponSkins/nockgun_royal_front.png" height="135" width="240"> | <img src="Images/WeaponSkins/nockgun_royal_rear.png" height="135" width="240"> |
-| Pike | `pike_royal` | <img src="Images/WeaponSkins/pike_royal_front.png" height="135" width="240"> | <img src="Images/WeaponSkins/pike_royal_rear.png" height="135" width="240"> |
-| Rapier | `rapier_royal` | N/A | N/A |
+| Pike | `pike_royal` | <img src="Images/WeaponSkins/pike_royal.jpg" height="135" width="240"> | N/A |
+| Rapier | `rapier_royal` | <img src="Images/WeaponSkins/rapier_royal.jpg" height="135" width="240"> | N/A |
 
 # Restricted
 
