@@ -72,7 +72,7 @@ These are rendered images, and not real ingame ones, ingame things are generally
 | Musket | `musket_inverted` | <img src="Images/WeaponSkins/musket_inverted.jpg" height="135" width="240"> |
 | Nockgun | `nockgun_inverted` | <img src="Images/WeaponSkins/nockgun_inverted.jpg" height="135" width="240"> |
 | Rapier | `rapier_inverted` | <img src="Images/WeaponSkins/rapier_inverted.jpg" height="135" width="240"> |
-| Tea | `teaCup_inverted` | <img src="Images/WeaponSkins/tea_inverted.png" height="135" width="240"> |
+| Tea | `teaCup_inverted` | <img src="Images/WeaponSkins/tea_inverted.jpg" height="135" width="240"> |
 | Spyglass | `spyglass_inverted` | <img src="Images/WeaponSkins/spyglass_inverted.jpg" height="135" width="240"> |
 
 ## Mosaic
@@ -93,15 +93,15 @@ These are rendered images, and not real ingame ones, ingame things are generally
 
 | Weapon | ID | Front | Rear |
 |:---:|:---:|:---:|:-------:|
-| Annely Revolver | `annelyRevolver_royal` | <img src="Images/WeaponSkins/annely_royal.jpg" height="135" width="240"> | N/A |
-| Axe | `axe_royal` | <img src="Images/WeaponSkins/axe_royal_front.png" height="135" width="240"> | <img src="Images/WeaponSkins/axe_royal_rear.png" height="135" width="240"> |
-| Dagger | `dagger_royal` | <img src="Images/WeaponSkins/dagger_royal.jpg" height="135" width="240"> | N/A |
-| Duckfoot | `duckfoot_royal` | <img src="Images/WeaponSkins/duckfoot_royal.jpg" height="135" width="240"> | N/A |
-| Grenade | `grenade_royal` | <img src="Images/WeaponSkins/grenade_royal.jpg" height="135" width="240"> | N/A |
-| Musket | `musket_royal` | <img src="Images/WeaponSkins/musket_royal.jpg" height="135" width="240"> | N/A |
-| Nockgun | `nockgun_royal` | <img src="Images/WeaponSkins/nockgun_royal.jpg" height="135" width="240"> | N/A |
-| Pike | `pike_royal` | <img src="Images/WeaponSkins/pike_royal.jpg" height="135" width="240"> | N/A |
-| Rapier | `rapier_royal` | <img src="Images/WeaponSkins/rapier_royal.jpg" height="135" width="240"> | N/A |
+| Annely Revolver | `annelyRevolver_royal` | <img src="Images/WeaponSkins/annely_royal.jpg" height="135" width="240"> |
+| Axe | `axe_royal` | <img src="Images/WeaponSkins/axe_royal.jpg" height="135" width="240"> |
+| Dagger | `dagger_royal` | <img src="Images/WeaponSkins/dagger_royal.jpg" height="135" width="240"> |
+| Duckfoot | `duckfoot_royal` | <img src="Images/WeaponSkins/duckfoot_royal.jpg" height="135" width="240"> |
+| Grenade | `grenade_royal` | <img src="Images/WeaponSkins/grenade_royal.jpg" height="135" width="240"> |
+| Musket | `musket_royal` | <img src="Images/WeaponSkins/musket_royal.jpg" height="135" width="240"> |
+| Nockgun | `nockgun_royal` | <img src="Images/WeaponSkins/nockgun_royal.jpg" height="135" width="240"> |
+| Pike | `pike_royal` | <img src="Images/WeaponSkins/pike_royal.jpg" height="135" width="240"> |
+| Rapier | `rapier_royal` | <img src="Images/WeaponSkins/rapier_royal.jpg" height="135" width="240"> |
 
 # Restricted
 

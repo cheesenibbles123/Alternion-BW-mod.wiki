@@ -25,4 +25,4 @@
 
 | First Used | ID | Creator | Image |
 |:--:|:--:|:--:|:------:|
-| **N/A** | `se_gold` |  Registrator | **N/A** |
+| **N/A** | `se_gold` |  Registrator | <img src="Images/Cannons/se_gold.png" height="135" width="240"> |
