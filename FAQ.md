@@ -39,37 +39,42 @@
 
 <details>
 	<summary>Will other people see my loadout as well as me?</summary>
+	<p>
 	Yes, all loadouts show for everyone on that server that also has the mod installed, as long as you didn't change your items after they started up their game they will see your currently equipped loadout.
-
+	</p>
 </details>
 
 <details>
 	<summary>Can I get any of these mods as individual setups?</summary>
+	<p>
 	Currently any standalone versions can be found under the [Modwake organisation](https://github.com/Modwake);
-
+	</p>
 </details>
 
 <details>
 	<summary>How do I access the configuration menu?</summary>
+	<p>
 	The default keybind is **"]"**, it can be rebound in the **AlternionConfig.cfg** file, located in **common\Blackwake\AlternionConfig.cfg** (If you are using the alternative config file it is located at **Blackwake/Blackwake_Data/Managed/Mods/Configs/AlternionConfig.cfg**. This file will also contain all the settings with which you will startup each time. Any changes made ingame will not save to the config file unless you hit the save button.
-
+</p>
 </details>
 
 <details>
 	<summary>I want to have my own skin, is it possible?</summary>
-	As of current you can disable the `downloadOnStartup` config option (To prevent the mod over-writing them on launch), and over-write and existing images should you wish to use your own assets instead.
+	<p>
+		As of current you can disable the `downloadOnStartup` config option (To prevent the mod over-writing them on launch), and over-write and existing images should you wish to use your own assets instead.
 
-	If you wish the asset to be added to the mod for all to see, it must be compliant with the following criteria:
+		If you wish the asset to be added to the mod for all to see, it must be compliant with the following criteria:
 
-	- Must be SFW
-	- Must be PG13
-	- (Ideally) Be of the correct dimensions
-		- Badge  (100x40)
-		- Flag (1025x512)
-		- MainSail / Sail / Cannon / Mortar / Swivel / Weapon (2048x2048)
-	- Be in a style that matches with that of the game
-		- More leeway for team assets to allow for proper team representation
+		- Must be SFW
+		- Must be PG13
+		- (Ideally) Be of the correct dimensions
+			- Badge  (100x40)
+			- Flag (1025x512)
+			- MainSail / Sail / Cannon / Mortar / Swivel / Weapon (2048x2048)
+		- Be in a style that matches with that of the game
+			- More leeway for team assets to allow for proper team representation
 
-	If you already have a skin unique to you ingame, then one of two options will occur, either the old skin is removed from the game, or it is made public for all to use.
+		If you already have a skin unique to you ingame, then one of two options will occur, either the old skin is removed from the game, or it is made public for all to use.
 
+	</p>
 </details>
