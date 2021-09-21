@@ -62,6 +62,8 @@
 |:---:|:---:|:----:|:-------:|
 | Starting GT badge | `GT` | <img src="Images/Badges/GT.png"> | Buccaneer Bay Brawl 2 |
 | Second GT badge | `GT2` | <img src="Images/Badges/GT2.png"> | Tournamentwake 6 |
+| Third GT badge | `GT3` | <img src="Images/Badges/GT3.png"> | **N/A** |
+| Fourth GT badge | `GT4` | <img src="Images/Badges/GT4.png"> | **N/A** |
 
 ### Rub My Duckies
 
