@@ -24,7 +24,7 @@
 			<li>Adjust (almost) everything at runtime ingame using toggle buttons</li>
 			<li>Option to save changes made at runtime (You can experiment by toggling on and off different options until you are happy, and then save)</li>
 			<li>Keybind changes (These can be found in the config file)</li>
-			<li>Additional optional config location (Default config is generated at `/Blackwake/AlternionConfig.cfg`. If you are using the smaller mods then you may wish to have the config under `Managed/Mods/Configs/` inline with the configs those mods use, this can be done by simply copying and/or moving the config file to that location)</li>
+			<li>Additional optional config location (Default config is generated at <b>/Blackwake/AlternionConfig.cfg</b>. If you are using the smaller mods then you may wish to have the config under <b>Managed/Mods/Configs/</b> inline with the configs those mods use, this can be done by simply copying and/or moving the config file to that location)</li>
 			</ul>
 	</ul>
 </details>
