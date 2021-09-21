@@ -21,6 +21,12 @@
 
 ## Teams
 
+### GT
+
+| First Used | ID | Creator | Image |
+|:--:|:--:|:--:|:------:|
+| **N/A** | `gtCannon` |  Spartan | **N/A** |
+
 ### SE
 
 | First Used | ID | Creator | Image |

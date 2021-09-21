@@ -63,6 +63,7 @@
 | First Used | ID | Creator | Image |
 |:--:|:--:|:--:|:------:|
 | **N/A** | `redGT` |  Spartan | <img src="Images/NormalSails/redGT.png" height="200" width="200"> |
+| **N/A** | `ligushkaSail` |  Spartan | <img src="Images/NormalSails/ligushkaSail.png" height="200" width="200"> |
 
 ### SE
 

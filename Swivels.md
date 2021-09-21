@@ -14,4 +14,8 @@
 
 # Restricted
 
-- N/A
+### GT
+
+| First Used | ID | Creator | Image |
+|:--:|:--:|:--:|:------:|
+| **N/A** | `gtSwivel` |  Spartan | **N/A** |
