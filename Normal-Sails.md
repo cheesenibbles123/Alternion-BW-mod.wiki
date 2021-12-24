@@ -45,7 +45,7 @@
 
 | Name | ID | Creator | Image |
 |:--:|:--:|:--:|:------:|
-| Christmas Snowflakes | `christmasSnow` | Archie | <img src="Images/MainSails/christmasSnow.png" height="200" width="200"> |
+| Christmas Snowflakes | `christmasSnow` | Archie | <img src="Images/NormalSails/christmasSnow.png" height="200" width="200"> |
 
 # Restricted
 
