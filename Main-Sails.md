@@ -53,6 +53,8 @@
 | Name | ID | Creator | Image |
 |:--:|:--:|:--:|:------:|
 | Christmas Tree | `christmasTreeMain` | Archie | <img src="Images/MainSails/christmasTreeMain.png" height="200" width="200"> |
+| Christmas Snowflakes | `christmasSnowMain` | Archie | <img src="Images/NormalSails/christmasSnow.png" height="200" width="200"> |
+
 # Restricted
 
 ## Independant
