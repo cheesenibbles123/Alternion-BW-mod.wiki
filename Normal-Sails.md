@@ -41,6 +41,12 @@
 | Inverted | `inverted` | Registrator | <img src="Images/NormalSails/inverted.png" height="200" width="200"> |
 | Sea Lion | `seaLionSec` | Nurax | <img src="Images/NormalSails/seaLionSec.png" height="200" width="200"> |
 
+## Seasonal
+
+| Name | ID | Creator | Image |
+|:--:|:--:|:--:|:------:|
+| Christmas Snowflakes | `christmasSnow` | Archie | <img src="Images/MainSails/christmasSnow.png" height="200" width="200"> |
+
 # Restricted
 
 ## Independant

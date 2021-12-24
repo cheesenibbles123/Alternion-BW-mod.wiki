@@ -48,6 +48,11 @@
 | Sea Lion | `seaLionMain` | Nurax | <img src="Images/MainSails/seaLionMain.png" height="200" width="200"> |
 | Spartans | `spartanSails` | Spartan | <img src="Images/MainSails/spartanSails.png" height="200" width="200"> |
 
+## Seasonal
+
+| Name | ID | Creator | Image |
+|:--:|:--:|:--:|:------:|
+| Christmas Tree | `christmasTreeMain` | Archie | <img src="Images/MainSails/christmasTreeMain.png" height="200" width="200"> |
 # Restricted
 
 ## Independant
