@@ -25,7 +25,7 @@
 
 | First Used | ID | Creator | Image |
 |:--:|:--:|:--:|:------:|
-| **N/A** | `gtCannon` |  Spartan | **N/A** |
+| **N/A** | `gtCannon` |  Spartan | <img src="Images/Cannons/gtCannon.png" height="135" width="240"> |
 
 ### SE
 

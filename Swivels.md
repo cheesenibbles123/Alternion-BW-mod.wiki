@@ -18,4 +18,4 @@
 
 | First Used | ID | Creator | Image |
 |:--:|:--:|:--:|:------:|
-| **N/A** | `gtSwivel` |  Spartan | **N/A** |
+| **N/A** | `gtSwivel` |  Spartan | <img src="Images/Swivels/gtSwivel.png" height="135" width="240"> |
