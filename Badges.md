@@ -33,6 +33,7 @@
 | Rocket | `rocket` | <img src="Images/Badges/rocket.png"> | Given to Westy for assisting with testing |
 | Shark | `shark` | <img src="Images/Badges/shark.png"> | Given to Space Shark for assisting with testing |
 | Swivel | `swivel` | <img src="Images/Badges/swivel.png"> | Given to Pernati for assisting with testing (Not that they knew they were assisting) |
+| LOtter | `Otter` | <img src="Images/Badges/Otter.png"> | Given to LOtter for assisting with testing |
 
 ## Event Badges
 
