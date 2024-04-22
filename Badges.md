@@ -91,3 +91,6 @@
 | Name | ID | Badge | First Used |
 |:---:|:---:|:----:|:-------:|
 | Starting UC badge | `UC` | <img src="Images/Badges/UC.png"> | Buccaneer Bay Brawl 2 |
+| Crew Rank | `UC_crew` | <img src="Images/Badges/UC_crew.png"> | **N/A** |
+| Commander Rank | `UC_commander` | <img src="Images/Badges/UC_commander.png"> | **N/A** |
+| General Rank | `UC_general` | <img src="Images/Badges/UC_general.png"> | **N/A** |
