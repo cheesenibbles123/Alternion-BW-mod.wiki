@@ -11,14 +11,11 @@
 - [Red](#red)
 - [Royal](#royal)
 
-[Individual Skins](#individualskins)
+[Individual Skins](#individual-skins)
 
 [Other](#other)
 - [Notes](#notes)
 - [Contributors](#contributors)
-
-### NOTE
-These are rendered images, and not real ingame ones, ingame things are generally reasonably darker
 
 # Public
 
@@ -39,21 +36,21 @@ These are rendered images, and not real ingame ones, ingame things are generally
 
 ## Christmas
 
-| Weapon | ID | Front | Rear |
-|:---:|:---:|:---:|:-------:|
-| Annely Revolver | `annelyRevolver_christmas` | N/A | N/A |
-| **Axe + Rapier** | `axe_christmas` | N/A | N/A |
-| Blunderbuss | `blunderbuss_christmas` | N/A | N/A |
-| Cutlass | `cutlass_christmas` | N/A | N/A |
-| Dagger | `dagger_christmas` | N/A | N/A |
-| Duckfoot | `duckfoot_christmas` | <img src="Images/WeaponSkins/duckfoot_christmas.png" height="135" width="240"> | N/A |
-| Grenade | `grenade_christmas` | N/A | N/A |
-| Hand Mortar | `handmortar_christmas` | N/A | N/A |
-| Musket | `musket_christmas` | <img src="Images/WeaponSkins/musket_christmas.png" height="135" width="240"> | N/A |
-| Nockgun | `nockgun_christmas` | <img src="Images/WeaponSkins/nockgun_christmas.png" height="135" width="240"> | N/A |
-| Pike | `pike_christmas` | N/A | N/A |
-| Rapier | `rapier_christmas` | N/A | N/A |
-| Short Pistol | `shortPistol_christmas` | N/A | N/A |
+| Weapon | ID | Image |
+|:---:|:---:|:---:|
+| Annely Revolver | `annelyRevolver_christmas` | N/A |
+| **Axe + Rapier** | `axe_christmas` | N/A |
+| Blunderbuss | `blunderbuss_christmas` | N/A |
+| Cutlass | `cutlass_christmas` | N/A |
+| Dagger | `dagger_christmas` | N/A |
+| Duckfoot | `duckfoot_christmas` | <img src="Images/WeaponSkins/duckfoot_christmas.png" height="135" width="240"> |
+| Grenade | `grenade_christmas` | N/A |
+| Hand Mortar | `handmortar_christmas` | N/A |
+| Musket | `musket_christmas` | <img src="Images/WeaponSkins/musket_christmas.png" height="135" width="240"> |
+| Nockgun | `nockgun_christmas` | <img src="Images/WeaponSkins/nockgun_christmas.png" height="135" width="240"> |
+| Pike | `pike_christmas` | N/A |
+| Rapier | `rapier_christmas` | N/A |
+| Short Pistol | `shortPistol_christmas` | N/A |
 
 ## Diamond
 
