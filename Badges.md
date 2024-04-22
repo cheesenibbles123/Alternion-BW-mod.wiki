@@ -19,7 +19,8 @@
 | Name | ID | Badge |
 |:---:|:---:|:----:|
 | Ice | `Ice` | <img src="Images/Badges/Ice.png"> |
-| magma | `magma` | <img src="Images/Badges/magma.png"> |
+| Magma | `magma` | <img src="Images/Badges/magma.png"> |
+| Blood Thirsty | `bloodThirsty` | <img src="Images/Badges/bloodThirsty.png"> |
 
 # Restricted
 
