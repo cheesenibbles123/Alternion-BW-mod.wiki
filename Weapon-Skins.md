@@ -2,7 +2,7 @@
 
 ## Contents
 
-[Public](#public)
+[Public Sets](#public)
 - [Blue](#blue)
 - [Christmas](#christmas)
 - [Diamond](#diamond)
@@ -11,7 +11,7 @@
 - [Red](#red)
 - [Royal](#royal)
 
-[Restriced](#restricted)
+[Individual Skins](#individualskins)
 
 [Other](#other)
 - [Notes](#notes)
@@ -103,9 +103,11 @@ These are rendered images, and not real ingame ones, ingame things are generally
 | Pike | `pike_royal` | <img src="Images/WeaponSkins/pike_royal.jpg" height="135" width="240"> |
 | Rapier | `rapier_royal` | <img src="Images/WeaponSkins/rapier_royal.jpg" height="135" width="240"> |
 
-# Restricted
+# Individual Skins
 
-- N/A
+| Weapon | ID | Image |
+|:---:|:---:|:---:|
+| Dagger | `dagger_stick` | <img src="Images/WeaponSkins/dagger_stick.png" height="135" width="240"> |
 
 # Other
 
