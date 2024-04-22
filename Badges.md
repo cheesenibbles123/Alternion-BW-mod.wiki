@@ -56,7 +56,7 @@
 | Name | ID | Badge | First Used |
 |:---:|:---:|:----:|:-------:|
 | Starting CC badge | `CC` | <img src="Images/Badges/CC.png"> | Buccaneer Bay Brawl 2 |
-| Second CC badge | `CC2` | <img src="Images/Badges/CC2.png"> | N/A |
+| Second CC badge | `CC2` | <img src="Images/Badges/CC2.png"> | Tournamentwake 8 |
 
 ### Great Tortuga
 
