@@ -84,3 +84,5 @@
 | First Used | ID | Creator | Image |
 |:--:|:--:|:--:|:------:|
 | Buccaneer Bay Brawl 2 | `PirateFrogSkin` | **TBD** | <img src="Images/NormalSails/PirateFrogSkin.png" height="200" width="200"> |
+| N/A | `UCSec` | SokoL1ck | <img src="Images/NormalSails/UCSec.png" height="200" width="200"> |
+
